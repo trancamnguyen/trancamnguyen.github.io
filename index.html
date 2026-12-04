@@ -3,280 +3,325 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Trần Thị Cẩm Nguyên</title>
+<title>Trần Thị Cẩm Nguyên · Quản lý chất lượng bệnh viện</title>
+<meta name="description" content="Trần Thị Cẩm Nguyên, Thạc sĩ Quản lý bệnh viện. Ghi chép về quản lý chất lượng, kiểm soát nhiễm khuẩn và an toàn người bệnh, nhìn từ dữ liệu và thực địa.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:ital,wght@0,400;0,500;0,600;0,700;0,800;0,900;1,500&display=swap" rel="stylesheet">
 <style>
-/* VOICE everyday-professional personal site: calm, warm, trustworthy
-   IDEA a hospital quality notebook opened to the public: chapters, timeline, case pages
-   PICTURE layered teal waves under a monogram seal with water-drop marks (clean hands, care)
-   COLOUR teal ground #136b7d with deep #0f4c5c depth, white ink, aqua #7fdcd2 support, sun #f4b942 accent
-   TYPE Be Vietnam Pro 800 for titles + Be Vietnam Pro 400 text
-   LAYOUT laptop: teal hero band, text left in quiet corner over full-bleed scene; phone: title, picture, buttons */
-:root{color-scheme:light dark;--bg:light-dark(#ffffff,#0b1f25);--ink:light-dark(#10282f,#e7f2f3);--soft:light-dark(#4a6168,#a9c2c6);--panel:light-dark(#f1f8f8,#12303a);--line:light-dark(#d5e7e8,#1f4652);--teal:#136b7d;--deep:#0f4c5c;--aqua:#7fdcd2;--sun:#f4b942;--tealink:light-dark(#0f5f70,#7fdcd2)}
-:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+/* VOICE bright, energetic, expert but friendly
+   IDEA personal-brand hub laid out like a thought-leader site: role headline, three doors in, tagline, colourful series tiles, writing hub
+   COLOUR cream ground, brand teal #1a7f8e (lighter than #0f4c5c), sun #ffc845, coral #ff7a5c, mint #5fd3c6
+   TYPE Be Vietnam Pro 900/800 headlines, 400 text */
+:root{color-scheme:light;--bg:#fffbf3;--white:#fff;--ink:#14303a;--soft:#53676e;--line:#ece4d6;--teal:#1a7f8e;--deep:#0f4c5c;--sun:#ffc845;--coral:#ff7a5c;--mint:#5fd3c6;--sky:#e6f6f4;--blush:#ffe9e1;--lemon:#fff3cf}
 *{box-sizing:border-box;min-width:0}
-html{scroll-behavior:smooth;scroll-padding-top:76px}
-body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.6 "Be Vietnam Pro",system-ui,sans-serif;overflow-x:clip}
+html{scroll-behavior:smooth;scroll-padding-top:80px}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.65 "Be Vietnam Pro",system-ui,sans-serif;overflow-x:clip}
 a{color:inherit}
 img{max-width:100%}
-.wrap{max-width:1240px;margin:0 auto}
-.band{padding-block:clamp(36px,5vw,72px);padding-left:max(5vw,16px);padding-right:max(5vw,16px)}
-h1,h2,h3{line-height:1.08;letter-spacing:-.02em;text-wrap:balance;margin:0}
-h2{font-size:clamp(28px,3.6vw,40px);font-weight:800}
-h3{font-size:19px;font-weight:700;line-height:1.3;letter-spacing:-.01em}
+.wrap{max-width:1200px;margin:0 auto;padding-inline:max(5vw,18px)}
+section{padding-block:clamp(48px,7vw,96px)}
+h1,h2,h3{margin:0;line-height:1.08;letter-spacing:-.025em;text-wrap:balance}
+h2{font-size:clamp(32px,4.4vw,52px);font-weight:900}
+h3{font-size:20px;font-weight:800;line-height:1.28;letter-spacing:-.01em}
 p{margin:0}
-.lead{font-size:17px;color:var(--soft);max-width:62ch;margin-top:12px}
+.eyebrow{display:inline-block;font-size:14px;font-weight:700;letter-spacing:.08em;text-transform:uppercase;color:var(--teal)}
+.lead{font-size:19px;color:var(--soft);max-width:60ch;margin-top:14px}
+.hl{background:linear-gradient(transparent 58%,var(--sun) 58%,var(--sun) 92%,transparent 92%);padding-inline:2px}
 /* header */
-header{position:sticky;top:0;z-index:20;background:var(--deep);color:#fff;padding:10px max(5vw,16px)}
-header .wrap{display:flex;align-items:center;gap:18px;flex-wrap:wrap}
-.logo{display:flex;align-items:center;gap:10px;text-decoration:none;font-weight:700}
-.seal{width:44px;height:44px;border-radius:50%;background:#fff;color:var(--deep);display:grid;place-items:center;font-weight:800;font-size:14px;letter-spacing:.02em;box-shadow:inset 0 0 0 3px var(--aqua)}
-nav{display:flex;gap:4px;flex-wrap:wrap;margin-left:auto}
-nav a{text-decoration:none;padding:10px 12px;border-radius:8px;font-weight:500;font-size:15px;color:#d8f1f0}
-nav a:hover,nav a:focus-visible{background:rgba(255,255,255,.12);color:#fff;outline:none}
+header{position:sticky;top:0;z-index:30;background:rgba(255,251,243,.92);backdrop-filter:blur(10px);border-bottom:1px solid var(--line)}
+header .wrap{display:flex;align-items:center;gap:16px;min-height:68px;flex-wrap:wrap}
+.logo{display:flex;align-items:center;gap:10px;text-decoration:none;font-weight:900;font-size:20px;letter-spacing:-.02em}
+.mark{width:38px;height:38px;border-radius:12px;background:var(--teal);color:#fff;display:grid;place-items:center;font-size:15px;font-weight:900;transform:rotate(-6deg);box-shadow:4px 4px 0 var(--sun)}
+nav{display:flex;gap:2px;margin-left:auto;flex-wrap:wrap}
+nav a{text-decoration:none;padding:10px 13px;border-radius:999px;font-weight:600;font-size:15px}
+nav a:hover,nav a:focus-visible{background:var(--lemon);outline:none}
+nav a.cta{background:var(--ink);color:#fff;margin-left:6px}
+nav a.cta:hover{background:var(--teal)}
 /* hero */
-.hero{position:relative;background:linear-gradient(160deg,var(--teal),var(--deep));color:#fff;overflow:hidden}
-.hero .wrap{position:relative;display:grid;grid-template-columns:minmax(0,1.05fr) minmax(0,1fr);gap:24px;align-items:center;min-height:min(78svh,620px)}
-.hero h1{font-size:clamp(36px,5.2vw,60px);font-weight:800}
-.hero .role{font-size:18px;color:#d8f1f0;margin-top:14px;max-width:34ch}
-.hero .intro{font-size:17px;color:#eaf8f7;margin-top:18px;max-width:52ch}
-.btns{display:flex;gap:12px;flex-wrap:wrap;margin-top:26px}
-.btn{display:inline-flex;align-items:center;min-height:48px;padding:0 22px;border-radius:10px;font-weight:600;text-decoration:none;border:2px solid transparent}
-.btn.main{background:#fff;color:var(--deep)}
-.btn.ghost{border-color:rgba(255,255,255,.6);color:#fff}
-.btn:hover{transform:translateY(-1px)}
-.btn:focus-visible{outline:3px solid var(--sun);outline-offset:2px}
-.scene{position:relative;height:clamp(300px,42vw,500px)}
-.scene svg{position:absolute;inset:0;width:100%;height:100%}
+.hero{padding-top:clamp(36px,6vw,80px);position:relative}
+.hero .wrap{display:grid;grid-template-columns:minmax(0,1.15fr) minmax(0,.85fr);gap:clamp(24px,4vw,56px);align-items:center}
+.hero h1{font-size:clamp(40px,6.2vw,78px);font-weight:900;margin-top:14px}
+.hero h1 em{font-style:normal;color:var(--teal)}
+.hero .sub{font-size:20px;color:var(--soft);margin-top:20px;max-width:46ch}
+.doors{display:flex;gap:12px;flex-wrap:wrap;margin-top:30px}
+.door{display:inline-flex;align-items:center;gap:10px;min-height:54px;padding:0 24px;border-radius:999px;font-weight:800;font-size:17px;text-decoration:none;border:2.5px solid var(--ink);background:var(--white);box-shadow:4px 4px 0 var(--ink);transition:transform .15s,box-shadow .15s}
+.door:hover{transform:translate(-2px,-2px);box-shadow:6px 6px 0 var(--ink)}
+.door:focus-visible{outline:3px solid var(--coral);outline-offset:3px}
+.door.a{background:var(--sun)}.door.b{background:var(--mint)}.door.c{background:var(--coral);color:#fff}
+.tagline{margin-top:30px;font-size:clamp(20px,2.2vw,26px);font-weight:800;letter-spacing:-.01em}
+.tagline span{color:var(--coral)}
+.art{position:relative;aspect-ratio:1/1;max-width:520px;width:100%;justify-self:end}
+.art svg{width:100%;height:100%;display:block}
+.bob{animation:bob 5s ease-in-out infinite}
+@keyframes bob{50%{transform:translateY(-10px)}}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}.bob{animation:none}}
 /* stats */
-.stats{background:var(--deep);color:#fff;padding-block:22px}
-.stats .wrap{display:grid;grid-template-columns:repeat(auto-fit,minmax(11em,1fr));gap:18px}
-.stat b{display:block;font-size:clamp(28px,3vw,38px);font-weight:800;color:var(--aqua);line-height:1.1}
-.stat span{font-size:14px;color:#cfe9ea}
+.stats{padding-block:0}
+.stats .grid{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:14px}
+.stat{border-radius:22px;padding:22px 22px 20px;border:2.5px solid var(--ink)}
+.stat b{display:block;font-size:clamp(30px,3.4vw,44px);font-weight:900;line-height:1;letter-spacing:-.03em}
+.stat span{display:block;margin-top:8px;font-size:15px;font-weight:600;line-height:1.4}
+.s1{background:var(--lemon)}.s2{background:var(--sky)}.s3{background:var(--blush)}.s4{background:var(--white)}
+/* series */
+.head{display:flex;justify-content:space-between;align-items:end;gap:20px;flex-wrap:wrap}
+.series{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:18px;margin-top:36px}
+.tile{position:relative;overflow:hidden;border-radius:26px;padding:26px;min-height:220px;display:flex;flex-direction:column;justify-content:space-between;text-align:left;font:inherit;border:0;cursor:pointer;transition:transform .2s}
+.tile:hover{transform:translateY(-4px) rotate(-.4deg)}
+.tile:focus-visible{outline:3px solid var(--ink);outline-offset:3px}
+.tile .no{font-size:14px;font-weight:800;letter-spacing:.08em;opacity:.85}
+.tile b{display:block;font-size:26px;font-weight:900;line-height:1.1;letter-spacing:-.02em;margin-top:10px;max-width:14ch}
+.tile span.d{display:block;font-size:15px;margin-top:10px;opacity:.92;max-width:32ch}
+.tile .count{margin-top:18px;font-size:14px;font-weight:800;display:inline-flex;align-items:center;gap:8px}
+.tile .count i{font-style:normal;background:rgba(255,255,255,.28);border-radius:999px;padding:4px 12px}
+@media(min-width:981px){.tile:first-child{grid-column:span 2}.tile:first-child b{max-width:22ch;font-size:32px}}
+.tile::after{content:"";position:absolute;right:-40px;bottom:-40px;width:150px;height:150px;border-radius:50%;background:rgba(255,255,255,.18)}
+/* posts */
+.writing{background:var(--white);border-block:1px solid var(--line)}
+.chips{display:flex;gap:8px;flex-wrap:wrap;margin-top:28px}
+.chip{font:inherit;font-size:15px;font-weight:700;min-height:44px;padding:0 18px;border-radius:999px;border:2px solid var(--line);background:var(--bg);color:var(--ink);cursor:pointer}
+.chip[aria-pressed=true]{background:var(--ink);border-color:var(--ink);color:#fff}
+.chip:focus-visible{outline:3px solid var(--coral);outline-offset:2px}
+.posts{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:22px;margin-top:28px}
+.post{display:flex;flex-direction:column;gap:10px;text-decoration:none;color:inherit;border-radius:22px;background:var(--bg);border:1px solid var(--line);overflow:hidden;transition:transform .2s,box-shadow .2s}
+.post:hover{transform:translateY(-4px);box-shadow:0 14px 30px -18px rgba(20,48,58,.45)}
+.post:focus-visible{outline:3px solid var(--coral);outline-offset:3px}
+.post .thumb{aspect-ratio:16/9;overflow:hidden;background:var(--sky)}
+.post .thumb img,.post .thumb svg{display:block;width:100%;height:100%;object-fit:cover;object-position:center 35%}
+.post .in{padding:4px 22px 22px;display:flex;flex-direction:column;gap:10px;flex:1}
+.post p{color:var(--soft);font-size:15.5px}
+.post small{margin-top:auto;font-size:14px;font-weight:700;color:var(--teal)}
+.post.feat{grid-column:1/-1;display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,1fr);gap:0;background:var(--lemon);border:2.5px solid var(--ink)}
+.post.feat .thumb{aspect-ratio:auto;height:100%;min-height:280px}
+.post.feat .in{padding:32px;justify-content:center}
+.post.feat h3{font-size:clamp(26px,2.8vw,36px);font-weight:900;letter-spacing:-.02em;line-height:1.12}
+.post.feat p{font-size:17px}
+.badge{align-self:flex-start;font-size:13px;font-weight:800;padding:5px 12px;border-radius:999px}
+.newtag{font-size:12px;font-weight:900;letter-spacing:.08em;text-transform:uppercase;color:var(--coral)}
+.ht{display:flex;flex-wrap:wrap;gap:4px 10px;font-size:13.5px;font-weight:600;color:var(--teal)}
 /* about */
-.about .wrap{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(24px,4vw,56px)}
-.about p+p{margin-top:14px}
-.creds{display:grid;gap:12px;align-content:start}
-.cred{background:var(--panel);border:1px solid var(--line);border-radius:12px;padding:16px 18px}
-.cred h3{font-size:16px}
-.cred p{color:var(--soft);font-size:15px;margin-top:4px}
-/* timeline */
-.journey{background:var(--panel)}
-.tl{list-style:none;margin:32px 0 0;padding:0;display:grid;gap:0}
-.tl li{display:grid;grid-template-columns:8.5em 28px minmax(0,1fr);gap:0 14px}
-.tl .when{font-weight:700;color:var(--tealink);text-align:right;padding-top:2px;white-space:nowrap}
-.tl .dot{position:relative}
-.tl .dot::before{content:"";position:absolute;left:13px;top:0;bottom:0;width:2px;background:var(--line)}
-.tl .dot::after{content:"";position:absolute;left:6px;top:6px;width:16px;height:16px;border-radius:50%;background:var(--teal);box-shadow:0 0 0 4px var(--panel),0 0 0 6px var(--aqua)}
-.tl li:last-child .dot::before{bottom:auto;height:14px}
-.tl .what{padding-bottom:26px}
-.tl .what p{color:var(--soft);margin-top:4px;font-size:15px}
-.tl .now .dot::after{background:var(--sun)}
-/* blog */
-.chips{display:flex;gap:8px;flex-wrap:wrap;margin-top:24px}
-.chip{font:inherit;font-size:15px;font-weight:600;min-height:44px;padding:0 16px;border-radius:999px;border:1.5px solid var(--line);background:transparent;color:var(--ink);cursor:pointer}
-.chip[aria-pressed=true]{background:var(--teal);border-color:var(--teal);color:#fff}
-.chip:focus-visible{outline:3px solid var(--sun);outline-offset:2px}
-.cats{display:grid;grid-template-columns:repeat(auto-fit,minmax(15em,1fr));gap:14px;margin-top:28px}
-.cat{border-radius:14px;padding:18px;color:#fff;min-height:132px;display:flex;flex-direction:column;justify-content:space-between;cursor:pointer;border:0;font:inherit;text-align:left}
-.cat b{font-size:18px}
-.cat span{font-size:14px;opacity:.92;margin-top:8px}
-.cat:focus-visible{outline:3px solid var(--sun);outline-offset:2px}
-.posts{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,19em),1fr));gap:16px;margin-top:22px}
-.post{border:1px solid var(--line);border-radius:14px;padding:20px;display:flex;flex-direction:column;gap:10px;background:var(--bg)}
-.tag{align-self:flex-start;font-size:13px;font-weight:600;padding:3px 10px;border-radius:999px;color:#fff}
-.post p{color:var(--soft);font-size:15px}
-.post small{margin-top:auto;color:var(--soft);font-size:13px}
-.note{font-size:13px;color:var(--soft);margin-top:14px}
-a.post .thumb{margin:-20px -20px 4px;border-radius:14px 14px 0 0;overflow:hidden;aspect-ratio:640/300;background:#e6f4f3}
-a.post .thumb svg,a.post .thumb img{display:block;width:100%;height:100%;object-fit:cover;object-position:center 30%}
-.hero-art{margin-top:22px;border-radius:16px;overflow:hidden}
-.hero-art svg,.hero-art img{display:block;width:100%;height:auto}
-a.post{text-decoration:none;color:inherit;transition:border-color .2s,transform .2s}
-a.post:hover{border-color:var(--teal);transform:translateY(-2px)}
-a.post:focus-visible{outline:3px solid var(--sun);outline-offset:2px}
-a.post small{color:var(--tealink);font-weight:600}
-.post.soon{opacity:.72;background:var(--panel)}
-.reader{position:fixed;inset:0;z-index:50;background:var(--bg);overflow-y:auto}
+.about .wrap{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(28px,5vw,72px);align-items:start}
+.quote{font-size:clamp(24px,2.8vw,34px);font-weight:800;line-height:1.3;letter-spacing:-.015em;margin-top:22px}
+.quote::before{content:"“";display:block;font-size:90px;line-height:.6;color:var(--coral);font-weight:900}
+.about .txt p+p{margin-top:16px}
+.about .txt{margin-top:22px;color:var(--soft)}
+.creds{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px}
+.cred{border-radius:20px;padding:20px;background:var(--white);border:1px solid var(--line)}
+.cred .ic{width:42px;height:42px;border-radius:12px;display:grid;place-items:center;font-size:20px;margin-bottom:12px}
+.cred h3{font-size:17px}
+.cred p{color:var(--soft);font-size:14.5px;margin-top:6px;line-height:1.5}
+/* journey */
+.journey{background:var(--sky)}
+.tl{list-style:none;margin:40px 0 0;padding:0;display:grid;grid-template-columns:repeat(6,minmax(0,1fr));gap:14px;counter-reset:s}
+.tl li{background:var(--white);border-radius:20px;padding:20px 18px;position:relative;border-top:6px solid var(--teal)}
+.tl li:nth-child(2){border-top-color:var(--mint)}.tl li:nth-child(3){border-top-color:var(--sun)}.tl li:nth-child(4){border-top-color:var(--teal)}.tl li:nth-child(5){border-top-color:var(--coral)}
+.tl li.now{background:var(--ink);color:#fff;border-top-color:var(--sun)}
+.tl .when{display:block;font-size:14px;font-weight:900;color:var(--teal);letter-spacing:.02em}
+.tl li.now .when{color:var(--sun)}
+.tl h3{font-size:16px;margin-top:8px}
+.tl p{font-size:14px;color:var(--soft);margin-top:8px;line-height:1.5}
+.tl li.now p{color:#cfe3e6}
+/* contact */
+.contact .box{border-radius:32px;background:var(--teal);color:#fff;padding:clamp(32px,5vw,64px);display:grid;grid-template-columns:minmax(0,1.3fr) minmax(0,.7fr);gap:28px;align-items:center;position:relative;overflow:hidden}
+.contact .box::before{content:"";position:absolute;width:320px;height:320px;border-radius:50%;background:var(--sun);right:-90px;top:-120px;opacity:.95}
+.contact .box::after{content:"";position:absolute;width:160px;height:160px;border-radius:50%;background:var(--coral);right:120px;bottom:-90px}
+.contact h2{color:#fff}
+.contact .lead{color:#e2f4f3}
+.contact .act{position:relative;z-index:1;display:flex;flex-direction:column;gap:12px;align-items:flex-start}
+.contact .door{border-color:var(--ink)}
+footer{padding-block:32px;font-size:14px;color:var(--soft)}
+footer .wrap{display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap}
+/* reader */
+.reader{position:fixed;inset:0;z-index:60;background:var(--bg);overflow-y:auto}
 .reader[hidden]{display:none}
-.rtop{position:sticky;top:0;background:var(--deep);padding:10px max(5vw,16px)}
-.back{display:inline-flex;align-items:center;min-height:44px;color:#fff;font-weight:600;text-decoration:none}
-.art{max-width:720px;margin:0 auto;padding:36px max(5vw,16px) 64px}
-.art h1{font-size:clamp(30px,4.4vw,44px);font-weight:800;margin-top:16px}
-.art .meta{color:var(--soft);font-size:14px;margin-top:12px;padding-bottom:20px;border-bottom:1px solid var(--line)}
-.art .body{font-size:17px;line-height:1.75}
-.art .body p{margin:18px 0 0}
-.art .body h2{font-size:22px;font-weight:700;margin-top:34px;color:var(--tealink);letter-spacing:-.01em}
-.art .body ul,.art .body ol{padding-left:1.3em;margin:14px 0 0}
-.art .body li{margin-top:8px}
-.art .body strong{color:var(--ink)}
-.art figure{margin:22px 0 0}
-.art figure img{display:block;width:100%;height:auto;border-radius:14px}
-.art .cap{font-size:14px;color:var(--soft);margin-top:10px;line-height:1.55}
+.rtop{position:sticky;top:0;z-index:2;background:rgba(255,251,243,.94);backdrop-filter:blur(8px);border-bottom:1px solid var(--line)}
+.rtop .wrap{display:flex;align-items:center;min-height:60px;gap:12px}
+.back{display:inline-flex;align-items:center;min-height:44px;font-weight:800;text-decoration:none}
+.article{max-width:740px;margin:0 auto;padding:36px max(5vw,18px) 72px}
+.article h1{font-size:clamp(32px,5vw,50px);font-weight:900;margin-top:16px}
+.article .meta{color:var(--soft);font-size:15px;margin-top:14px}
+.article .ht{margin-top:12px;font-size:14.5px}
+.cover{margin-top:26px;border-radius:24px;overflow:hidden;background:var(--sky)}
+.cover img,.cover svg{display:block;width:100%;height:auto}
+.body{font-size:18px;line-height:1.8}
+.body p{margin:20px 0 0}
+.body h2{font-size:24px;font-weight:900;margin-top:38px;letter-spacing:-.015em}
+.body h2::before{content:"";display:inline-block;width:14px;height:14px;border-radius:4px;background:var(--sun);margin-right:10px;transform:rotate(12deg)}
+.body ul,.body ol{padding-left:1.3em;margin:16px 0 0}
+.body li{margin-top:8px}
+.body figure{margin:24px 0 0}
+.body figure img{display:block;width:100%;height:auto;border-radius:18px}
+.body .cap{font-size:14.5px;color:var(--soft);margin-top:10px;line-height:1.55}
 .gal{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,150px),1fr));gap:12px;margin-top:18px}
 .gal figure{margin:0}
-.gal img{aspect-ratio:1;object-fit:cover}
+.gal img{aspect-ratio:1;object-fit:cover;border-radius:14px}
 .gal figcaption{font-size:13px;color:var(--soft);margin-top:6px}
-.next{display:grid;gap:4px;margin-top:44px;padding:20px;border-radius:14px;background:linear-gradient(160deg,var(--teal),var(--deep));color:#fff;text-decoration:none}
-.next span{font-size:13px;color:#cfe9ea}
-.next b{font-size:18px}
-/* projects */
-.projects{background:linear-gradient(170deg,var(--deep),#0a3946);color:#fff}
-.projects .lead{color:#cfe9ea}
-.cases{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,17em),1fr));gap:16px;margin-top:28px}
-.case{background:rgba(255,255,255,.07);border:1px solid rgba(255,255,255,.16);border-radius:14px;padding:22px;display:flex;flex-direction:column;gap:10px}
-.case svg{width:52px;height:52px}
-.case p{color:#d2ecec;font-size:15px}
-.status{margin-top:auto;font-size:14px;color:var(--sun);font-weight:600}
-a.case{text-decoration:none;color:#fff;transition:background .2s,transform .2s}
-a.case:hover{background:rgba(255,255,255,.13);transform:translateY(-2px)}
-a.case:focus-visible{outline:3px solid var(--sun);outline-offset:2px}
-.step{font-size:13px;font-weight:600;color:var(--aqua)}
-/* contact */
-.contact .wrap{display:grid;grid-template-columns:minmax(0,1.2fr) minmax(0,1fr);gap:28px;align-items:center}
-.card{background:var(--panel);border:1px solid var(--line);border-radius:16px;padding:24px}
-.card a{color:var(--tealink);font-weight:600;overflow-wrap:anywhere}
-.btn.teal{background:var(--teal);color:#fff;margin-top:16px}
-footer{background:var(--deep);color:#cfe9ea;font-size:14px;padding:22px max(5vw,16px)}
-footer .wrap{display:flex;gap:12px;justify-content:space-between;flex-wrap:wrap}
-@media(max-width:860px){.hero .wrap,.about .wrap,.contact .wrap{grid-template-columns:minmax(0,1fr)}.hero .wrap{min-height:0;padding-top:8px}.scene{height:260px;order:-1}}
-@media(max-width:600px){.cat{min-height:0;gap:6px}nav{margin-left:0;width:100%;overflow-x:auto;flex-wrap:nowrap}nav a{flex:none;padding:8px 10px;font-size:14px}.tl li{grid-template-columns:24px minmax(0,1fr)}.tl .when{grid-column:2;text-align:left}.tl .dot{grid-row:1/span 2;grid-column:1}.tl .what{grid-column:2}.tl .dot::after{left:4px}.tl .dot::before{left:11px}}
-@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}.drop{animation:none!important}}
-.drop{animation:float 6s ease-in-out infinite}
-@keyframes float{50%{transform:translateY(-8px)}}
+.sign{margin-top:44px;border-radius:22px;background:var(--lemon);border:2.5px solid var(--ink);padding:22px 24px;display:grid;gap:8px}
+.sign .who{font-weight:900;font-size:18px}
+.sign .role{font-size:15px;color:var(--soft)}
+.sign .mot{font-weight:800;color:var(--coral);font-size:16px}
+.tools{display:flex;gap:10px;flex-wrap:wrap;margin-top:6px}
+.copy{font:inherit;font-weight:800;font-size:15px;min-height:46px;padding:0 18px;border-radius:999px;border:2px solid var(--ink);background:var(--white);cursor:pointer}
+.copy:hover{background:var(--mint)}
+.copy:focus-visible{outline:3px solid var(--coral);outline-offset:2px}
+.copied{font-size:14px;font-weight:700;color:var(--teal);align-self:center}
+.next{display:grid;gap:4px;margin-top:22px;padding:22px 24px;border-radius:22px;background:var(--ink);color:#fff;text-decoration:none}
+.next span{font-size:13px;color:var(--sun);font-weight:800;letter-spacing:.06em;text-transform:uppercase}
+.next b{font-size:20px}
+/* responsive */
+@media(max-width:980px){.series{grid-template-columns:repeat(2,minmax(0,1fr))}.posts{grid-template-columns:repeat(2,minmax(0,1fr))}.tl{grid-template-columns:repeat(3,minmax(0,1fr))}.stats .grid{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:760px){.hero .wrap,.about .wrap,.contact .box{grid-template-columns:minmax(0,1fr)}.art{max-width:340px;justify-self:center;order:-1}.post.feat{grid-template-columns:minmax(0,1fr)}.post.feat .thumb{min-height:0;aspect-ratio:16/9}.post.feat .in{padding:24px}}
+@media(max-width:600px){body{font-size:16px}nav{margin-left:0;width:100%;overflow-x:auto;flex-wrap:nowrap;padding-bottom:8px}nav a{flex:none;font-size:14px;padding:8px 12px}.series,.posts,.creds{grid-template-columns:minmax(0,1fr)}.tl{grid-template-columns:minmax(0,1fr)}.tile{min-height:0}.door{min-height:50px;padding:0 20px;font-size:16px}.body{font-size:17px}}
 </style>
 </head>
 <body>
 
 <header>
   <div class="wrap">
-    <a class="logo" href="#top"><span class="seal">TCN</span><span>Cẩm Nguyên</span></a>
+    <a class="logo" href="#top"><span class="mark">CN</span>Cẩm Nguyên</a>
     <nav aria-label="Menu chính">
+      <a href="#chuyen-de">Chuyên đề</a>
+      <a href="#bai-viet">Bài viết</a>
       <a href="#gioi-thieu">Giới thiệu</a>
       <a href="#hanh-trinh">Hành trình</a>
-      <a href="#goc-chia-se">Góc chia sẻ</a>
-      
-      <a href="#lien-he">Liên hệ</a>
+      <a class="cta" href="#lien-he">Hợp tác</a>
     </nav>
   </div>
 </header>
 
-<section class="hero band" id="top">
+<section class="hero" id="top">
   <div class="wrap">
     <div>
-      <h1>Trần Thị Cẩm Nguyên</h1>
-      <p class="role">Thạc sĩ Quản lý bệnh viện · Kiểm soát nhiễm khuẩn · Quản lý chất lượng và an toàn người bệnh</p>
-      <p class="intro">Nơi tôi ghi lại những gì đã học được qua hơn mười lăm năm làm việc trong y tế cộng đồng và bệnh viện, từ những buổi tập huấn ở nhà máy, những ca giám sát nhiễm khuẩn, đến các đề án cải tiến chất lượng. Và cả những chuyện đời thường của một người mẹ đi làm.</p>
-      <div class="btns">
-        <a class="btn main" href="#goc-chia-se">Đọc bài viết</a>
-        <a class="btn ghost" href="#lien-he">Trao đổi hợp tác</a>
+      <span class="eyebrow">Trần Thị Cẩm Nguyên · ThS Quản lý bệnh viện</span>
+      <h1>Quản lý chất lượng bệnh viện, <em>nhìn từ dữ liệu</em> và thực địa.</h1>
+      <p class="sub">Hơn 15 năm đi từ dự án cộng đồng, khoa Kiểm soát nhiễm khuẩn đến hệ thống chất lượng. Ở đây tôi chia sẻ những gì đã làm thật, đo thật và học được thật.</p>
+      <div class="doors">
+        <a class="door a" href="#chuyen-de">Chuyên đề</a>
+        <a class="door b" href="#bai-viet">Bài viết</a>
+        <a class="door c" href="#lien-he">Hợp tác</a>
       </div>
+      <p class="tagline"><span>“</span><span class="hl">Đo đúng – Hiểu đúng – Cải tiến đúng</span><span>”</span></p>
     </div>
-    <div class="scene" aria-hidden="true">
-      <svg viewBox="0 0 600 500" preserveAspectRatio="xMidYMax slice">
-        <defs>
-          <radialGradient id="glow" cx="50%" cy="45%" r="55%"><stop offset="0" stop-color="#7fdcd2" stop-opacity=".55"/><stop offset="1" stop-color="#7fdcd2" stop-opacity="0"/></radialGradient>
-          <linearGradient id="w1" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#2a8a9b"/><stop offset="1" stop-color="#16697a"/></linearGradient>
-          <linearGradient id="w2" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#1b7a8b"/><stop offset="1" stop-color="#0f5868"/></linearGradient>
-          <linearGradient id="w3" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#0f5868"/><stop offset="1" stop-color="#0b3f4c"/></linearGradient>
-          <linearGradient id="dr" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#ffffff"/><stop offset="1" stop-color="#bfeee9"/></linearGradient>
-          <path id="drop" d="M0,-26 C10,-10 18,0 18,10 A18,18 0 0 1 -18,10 C-18,0 -10,-10 0,-26Z"/>
-        </defs>
-        <circle cx="300" cy="215" r="230" fill="url(#glow)"/>
-        <g fill="none" stroke="#ffffff" stroke-opacity=".18" stroke-width="2">
-          <circle cx="300" cy="210" r="150"/><circle cx="300" cy="210" r="185"/><circle cx="300" cy="210" r="222" stroke-dasharray="4 10"/>
+    <div class="art" aria-hidden="true">
+      <svg viewBox="0 0 520 520">
+        <circle cx="270" cy="250" r="210" fill="#ffc845"/>
+        <circle cx="120" cy="420" r="70" fill="#5fd3c6"/>
+        <circle cx="440" cy="90" r="38" fill="#ff7a5c"/>
+        <g class="bob">
+          <rect x="110" y="140" width="300" height="230" rx="28" fill="#fff" stroke="#14303a" stroke-width="5"/>
+          <rect x="110" y="140" width="300" height="52" rx="26" fill="#1a7f8e" stroke="#14303a" stroke-width="5"/>
+          <rect x="110" y="170" width="300" height="22" fill="#1a7f8e"/>
+          <line x1="110" y1="192" x2="410" y2="192" stroke="#14303a" stroke-width="5"/>
+          <circle cx="142" cy="166" r="8" fill="#ffc845"/><circle cx="166" cy="166" r="8" fill="#ff7a5c"/><circle cx="190" cy="166" r="8" fill="#5fd3c6"/>
+          <g stroke="#ece4d6" stroke-width="3"><line x1="140" y1="240" x2="385" y2="240"/><line x1="140" y1="285" x2="385" y2="285"/><line x1="140" y1="330" x2="385" y2="330"/></g>
+          <rect x="150" y="290" width="34" height="50" rx="8" fill="#5fd3c6"/>
+          <rect x="200" y="270" width="34" height="70" rx="8" fill="#5fd3c6"/>
+          <rect x="250" y="250" width="34" height="90" rx="8" fill="#1a7f8e"/>
+          <rect x="300" y="226" width="34" height="114" rx="8" fill="#1a7f8e"/>
+          <rect x="350" y="210" width="34" height="130" rx="8" fill="#ff7a5c"/>
+          <polyline points="167,282 217,262 267,240 317,218 367,200" fill="none" stroke="#14303a" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
+          <g fill="#fff" stroke="#14303a" stroke-width="4"><circle cx="167" cy="282" r="7"/><circle cx="217" cy="262" r="7"/><circle cx="267" cy="240" r="7"/><circle cx="317" cy="218" r="7"/><circle cx="367" cy="200" r="9" fill="#ffc845"/></g>
         </g>
-        <circle cx="300" cy="210" r="112" fill="#ffffff"/>
-        <circle cx="300" cy="210" r="112" fill="none" stroke="#7fdcd2" stroke-width="8"/>
-        <circle cx="300" cy="210" r="96" fill="none" stroke="#0f4c5c" stroke-opacity=".15" stroke-width="2"/>
-        <text x="300" y="228" text-anchor="middle" font-family="Be Vietnam Pro, sans-serif" font-weight="800" font-size="54" fill="#0f4c5c" letter-spacing="2">TCN</text>
-        <text x="300" y="262" text-anchor="middle" font-family="Be Vietnam Pro, sans-serif" font-weight="600" font-size="14" fill="#136b7d">Đà Nẵng</text>
-        <g class="drop"><use href="#drop" x="130" y="120" fill="url(#dr)" opacity=".9"/></g>
-        <g class="drop" style="animation-delay:-2s"><use href="#drop" x="478" y="96" fill="url(#dr)" transform="scale(1)" opacity=".75"/></g>
-        <g class="drop" style="animation-delay:-4s"><use href="#drop" x="500" y="250" fill="#f4b942"/></g>
-        <use href="#drop" x="96" y="268" fill="#7fdcd2" opacity=".8"/>
-        <path d="M0,360 C90,320 170,345 250,370 C340,398 440,330 600,350 L600,500 L0,500Z" fill="url(#w1)"/>
-        <path d="M0,400 C120,370 200,420 310,415 C420,410 480,380 600,395 L600,500 L0,500Z" fill="url(#w2)"/>
-        <path d="M0,440 C140,425 260,460 380,452 C470,446 530,432 600,440 L600,500 L0,500Z" fill="url(#w3)"/>
-        <path d="M0,360 C90,320 170,345 250,370 C340,398 440,330 600,350" fill="none" stroke="#7fdcd2" stroke-opacity=".6" stroke-width="2"/>
+        <g class="bob" style="animation-delay:-1.6s">
+          <circle cx="400" cy="380" r="52" fill="#ff7a5c" stroke="#14303a" stroke-width="5"/>
+          <path d="M378,382 l16,16 l30,-32" fill="none" stroke="#fff" stroke-width="10" stroke-linecap="round" stroke-linejoin="round"/>
+        </g>
+        <g class="bob" style="animation-delay:-3s">
+          <path d="M96,150 C112,178 126,196 126,214 A30,30 0 0 1 66,214 C66,196 80,178 96,150Z" fill="#5fd3c6" stroke="#14303a" stroke-width="5"/>
+          <path d="M84,214 a12,12 0 0 0 12,12" fill="none" stroke="#fff" stroke-width="5" stroke-linecap="round"/>
+        </g>
+        <g fill="#14303a"><path d="M455,250 l6,14 l14,6 l-14,6 l-6,14 l-6,-14 l-14,-6 l14,-6z"/><path d="M60,320 l4,9 l9,4 l-9,4 l-4,9 l-4,-9 l-9,-4 l9,-4z"/></g>
       </svg>
     </div>
   </div>
 </section>
 
-<div class="stats">
-  <div class="wrap">
-    <div class="stat"><b>11 năm</b><span>Trưởng khoa Kiểm soát nhiễm khuẩn</span></div>
-    <div class="stat"><b>21</b><span>Nhân sự từng trực tiếp quản lý</span></div>
-    <div class="stat"><b>7 nhà máy</b><span>Điều phối HERproject thời làm NGO</span></div>
-    <div class="stat"><b>83 tiêu chí</b><span>Tham gia đánh giá chất lượng bệnh viện</span></div>
+<section class="stats">
+  <div class="wrap grid">
+    <div class="stat s1"><b>15+ năm</b><span>Y tế cộng đồng, KSNK và quản lý chất lượng</span></div>
+    <div class="stat s2"><b>11 năm</b><span>Trưởng khoa Kiểm soát nhiễm khuẩn</span></div>
+    <div class="stat s3"><b>21 người</b><span>Đội ngũ từng trực tiếp dẫn dắt</span></div>
+    <div class="stat s4"><b>83 tiêu chí</b><span>Đánh giá chất lượng bệnh viện</span></div>
   </div>
-</div>
+</section>
 
-<section class="about band" id="gioi-thieu">
+<section id="chuyen-de">
+  <div class="wrap">
+    <div class="head">
+      <div>
+        <span class="eyebrow">Chuyên đề</span>
+        <h2>Mỗi chuyên đề là <span class="hl">một câu hỏi</span> tôi theo đuổi.</h2>
+      </div>
+    </div>
+    <div class="series" id="series"></div>
+  </div>
+</section>
+
+<section class="writing" id="bai-viet">
+  <div class="wrap">
+    <span class="eyebrow">Bài viết</span>
+    <h2>Ghi chép mới nhất</h2>
+    <p class="lead">Viết cho đồng nghiệp làm chất lượng, kiểm soát nhiễm khuẩn, nhân viên y tế và cả người bệnh. Kể bằng chuyện thật, ẩn danh cẩn thận.</p>
+    <div class="chips" id="chips" role="group" aria-label="Lọc theo chuyên đề"></div>
+    <div class="posts" id="posts"></div>
+  </div>
+</section>
+
+<section class="about" id="gioi-thieu">
   <div class="wrap">
     <div>
-      <h2>Giới thiệu</h2>
-      <p class="lead">Tôi bắt đầu từ y tế công cộng và công tác cộng đồng, rồi gắn bó lâu dài với kiểm soát nhiễm khuẩn và quản lý chất lượng bệnh viện.</p>
-      <p style="margin-top:18px">Bốn năm làm dự án ở tổ chức phi chính phủ dạy tôi cách lắng nghe cộng đồng, giám sát, đánh giá và cải tiến bằng số liệu. Mười một năm làm trưởng khoa Kiểm soát nhiễm khuẩn dạy tôi rằng an toàn của người bệnh nằm trong những việc rất nhỏ được làm đúng mỗi ngày, bởi những con người cần được hỗ trợ.</p>
-      <p>Hiện tôi làm công tác kiểm soát chất lượng: theo dõi tuân thủ quy trình, quản lý sự cố và kiểm tra quy trình chuyên môn. Tôi quan tâm đến văn hóa an toàn người bệnh, sức khỏe của nhân viên y tế và cách đưa công nghệ vào bệnh viện một cách an toàn.</p>
+      <span class="eyebrow">Giới thiệu</span>
+      <h2>Xin chào, tôi là Cẩm Nguyên.</h2>
+      <p class="quote">An toàn của người bệnh nằm trong những việc rất nhỏ được làm đúng mỗi ngày, và trong những con số được đo đúng.</p>
+      <div class="txt">
+        <p>Bốn năm làm dự án ở tổ chức phi chính phủ dạy tôi đi đến tận nơi, nhìn từng chi tiết, giám sát và đánh giá bằng số liệu. Mười một năm làm trưởng khoa Kiểm soát nhiễm khuẩn dạy tôi rằng hệ thống tốt là hệ thống khiến làm đúng trở thành cách dễ nhất.</p>
+        <p>Hiện tôi làm công tác kiểm soát chất lượng: theo dõi tuân thủ quy trình, quản lý sự cố, chuẩn hóa và số hóa dữ liệu chất lượng. Tôi quan tâm đến văn hóa an toàn người bệnh, sức khỏe của nhân viên y tế, và cách để dữ liệu thật sự giúp người làm lâm sàng.</p>
+      </div>
     </div>
     <div class="creds">
-      <div class="cred"><h3>Thạc sĩ Quản lý bệnh viện</h3><p>Trường Đại học Y tế Công cộng. Luận văn về kiệt sức nghề nghiệp của nhân viên y tế khối lâm sàng.</p></div>
-      <div class="cred"><h3>Cử nhân Y tế công cộng</h3><p>Đại học Y Dược TP. Hồ Chí Minh. Khóa luận về giáo dục sức khỏe phòng chống sốt xuất huyết cho học sinh.</p></div>
-      <div class="cred"><h3>Giảng viên nguồn (Training of Trainers)</h3><p>Được đào tạo chính thức bởi USAID, năm 2010.</p></div>
-      <div class="cred"><h3>Tiêu chuẩn chất lượng</h3><p>Bộ 83 tiêu chí chất lượng bệnh viện Việt Nam; tìm hiểu JCI và ACHS để áp dụng.</p></div>
+      <div class="cred"><div class="ic" style="background:var(--lemon)">🎓</div><h3>Thạc sĩ Quản lý bệnh viện</h3><p>Trường Đại học Y tế Công cộng. Nghiên cứu về kiệt sức nghề nghiệp của nhân viên y tế lâm sàng.</p></div>
+      <div class="cred"><div class="ic" style="background:var(--sky)">📘</div><h3>Cử nhân Y tế công cộng</h3><p>Đại học Y Dược TP. Hồ Chí Minh.</p></div>
+      <div class="cred"><div class="ic" style="background:var(--blush)">🎤</div><h3>Giảng viên nguồn (ToT)</h3><p>Được đào tạo chính thức bởi USAID, năm 2010.</p></div>
+      <div class="cred"><div class="ic" style="background:var(--lemon)">✅</div><h3>Tiêu chuẩn chất lượng</h3><p>Bộ 83 tiêu chí chất lượng bệnh viện Việt Nam; tìm hiểu JCI và ACHS để áp dụng.</p></div>
+      <div class="cred"><div class="ic" style="background:var(--sky)">📊</div><h3>Dữ liệu chất lượng</h3><p>Chuẩn hóa chỉ số, tự động hóa báo cáo và dashboard giám sát.</p></div>
+      <div class="cred"><div class="ic" style="background:var(--blush)">🧼</div><h3>Kiểm soát nhiễm khuẩn</h3><p>Xây dựng hệ thống KSNK cho bệnh viện và phòng khám.</p></div>
     </div>
   </div>
 </section>
 
-<section class="journey band" id="hanh-trinh">
+<section class="journey" id="hanh-trinh">
   <div class="wrap">
-    <h2>Hành trình</h2>
-    <p class="lead">Từ cộng đồng vào bệnh viện, từ phòng bệnh đến hệ thống chất lượng.</p>
+    <span class="eyebrow">Hành trình</span>
+    <h2>Từ cộng đồng vào bệnh viện, từ phòng bệnh đến hệ thống.</h2>
     <ol class="tl">
-      <li><span class="when">2009</span><span class="dot"></span><div class="what"><h3>Trung tâm Truyền thông Giáo dục sức khỏe tỉnh Bình Dương</h3><p>Nhân viên Phòng Kế hoạch, ngay sau khi tốt nghiệp Cử nhân Y tế công cộng.</p></div></li>
-      <li><span class="when">2009 – 2012</span><span class="dot"></span><div class="what"><h3>Life Centre, tổ chức phi chính phủ</h3><p>Quản lý dự án, giám sát và đánh giá, điều phối HERproject chăm sóc sức khỏe nữ công nhân tại 7 nhà máy. Tham gia dự án Stepping Stone hỗ trợ trẻ mồ côi ở Ba Chúc, An Giang.</p></div></li>
-      <li><span class="when">Hoàn Mỹ</span><span class="dot"></span><div class="what"><h3>Bệnh viện Hoàn Mỹ Sài Gòn</h3><p>Một năm làm kiểm soát nhiễm khuẩn, bước đầu tiên vào môi trường bệnh viện.</p></div></li>
-      <li><span class="when">11 năm</span><span class="dot"></span><div class="what"><h3>Trưởng khoa Kiểm soát nhiễm khuẩn, một bệnh viện tư nhân tại Đà Nẵng</h3><p>Xây dựng hệ thống kiểm soát nhiễm khuẩn cho cơ sở chính và phòng khám, quản lý đội ngũ 21 người.</p></div></li>
-      <li><span class="when">2022</span><span class="dot"></span><div class="what"><h3>Thạc sĩ Quản lý bệnh viện</h3><p>Trường Đại học Y tế Công cộng.</p></div></li>
-      <li class="now"><span class="when">Từ 12/2025</span><span class="dot"></span><div class="what"><h3>Phó Trưởng Đơn vị Kiểm soát chất lượng</h3><p>Kiểm soát tuân thủ quy trình toàn viện, quản lý vòng đời sự cố, kiểm tra quy trình chuyên môn mảng vắc xin.</p></div></li>
+      <li><span class="when">2009</span><h3>Truyền thông giáo dục sức khỏe</h3><p>Phòng Kế hoạch, Trung tâm TT-GDSK tỉnh Bình Dương.</p></li>
+      <li><span class="when">2009 – 2012</span><h3>Life Centre (NGO)</h3><p>Quản lý dự án, M&amp;E, điều phối HERproject tại 7 nhà máy; dự án hỗ trợ trẻ em ở Ba Chúc.</p></li>
+      <li><span class="when">1 năm</span><h3>Bệnh viện Hoàn Mỹ Sài Gòn</h3><p>Bước đầu vào kiểm soát nhiễm khuẩn bệnh viện.</p></li>
+      <li><span class="when">11 năm</span><h3>Trưởng khoa Kiểm soát nhiễm khuẩn</h3><p>Xây dựng hệ thống KSNK cho cơ sở chính và phòng khám, dẫn dắt đội 21 người.</p></li>
+      <li><span class="when">2022</span><h3>Thạc sĩ Quản lý bệnh viện</h3><p>Trường Đại học Y tế Công cộng.</p></li>
+      <li class="now"><span class="when">Hiện nay</span><h3>Kiểm soát chất lượng bệnh viện</h3><p>Tuân thủ quy trình, quản lý sự cố, số hóa dữ liệu chất lượng.</p></li>
     </ol>
   </div>
 </section>
 
-<section class="band" id="goc-chia-se">
+<section class="contact" id="lien-he">
   <div class="wrap">
-    <h2>Góc chia sẻ</h2>
-    <p class="lead">Viết cho đồng nghiệp, nhân viên y tế, người bệnh và gia đình. Mỗi chuyên mục là một phần của cùng một con người.</p>
-    <div class="cats" id="cats"></div>
-    <div class="chips" id="chips" role="group" aria-label="Lọc theo chuyên mục"></div>
-    <div class="posts" id="posts"></div>
-    
-  </div>
-</section>
-
-
-
-<section class="contact band" id="lien-he">
-  <div class="wrap">
-    <div>
-      <h2>Trao đổi và hợp tác</h2>
-      <p class="lead">Tôi sẵn lòng trao đổi về kiểm soát nhiễm khuẩn, quản lý chất lượng, an toàn người bệnh, tập huấn và các dự án cộng đồng.</p>
-    </div>
-    <div class="card">
-      <h3>LinkedIn</h3>
-      <p style="margin-top:6px"><a href="https://www.linkedin.com/in/trancamnguyen">linkedin.com/in/trancamnguyen</a></p>
-      <a class="btn teal" href="https://www.linkedin.com/in/trancamnguyen">Kết nối trên LinkedIn</a>
+    <div class="box">
+      <div style="position:relative;z-index:1">
+        <span class="eyebrow" style="color:var(--sun)">Hợp tác</span>
+        <h2>Cùng trao đổi để làm chất lượng nhẹ nhàng hơn.</h2>
+        <p class="lead">Kiểm soát nhiễm khuẩn, quản lý chất lượng, an toàn người bệnh, dữ liệu và dashboard, tập huấn cho đội ngũ.</p>
+      </div>
+      <div class="act">
+        <a class="door a" href="https://www.linkedin.com/in/trancamnguyen">Kết nối trên LinkedIn →</a>
+      </div>
     </div>
   </div>
 </section>
 
 <footer>
   <div class="wrap">
-    <span>© 2026 Trần Thị Cẩm Nguyên</span>
+    <span>© 2026 Trần Thị Cẩm Nguyên · Đo đúng – Hiểu đúng – Cải tiến đúng</span>
     <span>Đà Nẵng, Việt Nam</span>
   </div>
 </footer>
@@ -285,38 +330,66 @@ footer .wrap{display:flex;gap:12px;justify-content:space-between;flex-wrap:wrap}
 
 <script>
 {
+  const MOTTO='Đo đúng – Hiểu đúng – Cải tiến đúng';
+  const SIGN='Trần Thị Cẩm Nguyên – ThS Quản lý bệnh viện | 15 năm KSNK & Quản lý chất lượng';
   const cats=[
-    {id:'ksnk',name:'Kiểm soát nhiễm khuẩn',desc:'Kinh nghiệm thực tế từ khoa KSNK',c:'#136b7d'},
-    {id:'qlcl',name:'Chất lượng và an toàn người bệnh',desc:'Sự cố, tiêu chuẩn, văn hóa an toàn',c:'#0f4c5c'},
-    {id:'ngo',name:'Ghi chép từ NGO',desc:'Dự án cộng đồng, tập huấn, giám sát',c:'#2f8f7e'},
-    {id:'cai-tien',name:'Học làm cải tiến',desc:'Cải tiến nhỏ, làm được ngay',c:'#1f7f95'},
-    {id:'tan-man',name:'Tản mạn cuộc sống',desc:'Nghề, người và những ngày thường',c:'#b07a1c'},
-    {id:'nuoi-con',name:'Nuôi dạy con',desc:'Làm mẹ, học cùng con',c:'#c0576b'}
+    {id:'ksnk',n:'01',name:'KSNK nhìn từ thực địa',desc:'Kiểm soát nhiễm khuẩn qua những chuyện thật ở khoa phòng.',bg:'#1a7f8e',fg:'#fff'},
+    {id:'qlcl',n:'02',name:'Chất lượng & an toàn người bệnh',desc:'Sự cố, tiêu chuẩn, trải nghiệm và văn hóa an toàn.',bg:'#ff7a5c',fg:'#14303a'},
+    {id:'cai-tien',n:'03',name:'Dữ liệu & cải tiến',desc:'Đo gì, đo sao cho đúng, và biến con số thành hành động.',bg:'#ffc845',fg:'#14303a'},
+    {id:'ngo',n:'04',name:'Ghi chép từ NGO',desc:'Đi từng nhà, nhìn từng chi tiết: những bài học đầu nghề.',bg:'#5fd3c6',fg:'#14303a'},
+    {id:'tan-man',n:'05',name:'Tản mạn',desc:'Nghề, người và những ngày thường.',bg:'#14303a',fg:'#fff'},
+    {id:'nuoi-con',n:'06',name:'Nuôi dạy con',desc:'Làm mẹ, học cùng con.',bg:'#b8a2f0',fg:'#14303a'}
   ];
-  const posts=[{"id": "hai-can-nuoc-rua-tay-giac-mo-zero", "cat": "ksnk", "t": "Hai can nước rửa tay và giấc mơ ZERO", "s": "Một trang nhật ký cũ về một khoa Hồi sức, một người trưởng khoa lo từng việc nhỏ, và lời hứa dám nghĩ đến con số không.", "d": "26/11/2026", "m": 2, "h": "<p class=\"cap\">Một trang nhật ký cũ, viết ngày 26/3/2018, vào một buổi chiều nhiều hy vọng.<\/p><p>Có lần tôi đọc được Targeting Zero, chiến dịch đưa nhiễm khuẩn bệnh viện về con số không ở Mỹ. Tôi ngưỡng mộ, nhưng chưa từng dám nghĩ ở đây cũng làm được.<\/p><p>Rồi một khoa Hồi sức mở cửa. Tháng đầu, mỗi ngày chỉ vài người bệnh, vậy mà khoa đã dùng sang can sát khuẩn tay thứ hai. Mười lít, tức là hơn trăm lần bàn tay được làm sạch mỗi ngày. Tôi đứng ở góc khoa rất lâu. Ai cũng sát khuẩn tay trước và sau khi chạm vào người bệnh. Không ai nhắc, cũng không ai đang bị giám sát.<\/p><p>Mỗi ngày, bệnh viện có gần 1.000 lượt người bệnh đến khám. Nắm cửa, nút thang máy, bàn phím, điện thoại, đâu cũng có thể là nơi vi khuẩn trú ngụ. Vậy mà trong khoa, từ không khí phòng đến sàn, giường, bàn, mọi thứ đều được chăm chút ngay từ đầu. Tôi tự hỏi: nếu những việc ấy đã làm được, tại sao chúng ta không dám nghĩ đến ZERO?<\/p><p>Điều tôi nhớ nhất là người trưởng khoa. Anh lo đến từng việc nhỏ: cái giá sát khuẩn tay đặt ở đâu, cái bàn để bộ hút đờm ra sao, cái giá nhỏ treo dây máy thở thế nào. Việc gì anh cũng bàn kỹ với cả khoa, sao cho điều dưỡng thuận tay mà vẫn sạch. Tôi nhớ những lần chạy xuống khoa, cầm thước đo từng cái giá, rồi lại cùng anh ngồi bàn tiếp. Có một người đứng đầu như vậy, những việc nhỏ không bao giờ bị xem là nhỏ.<\/p><p>Ở khoa ấy, không việc gì được làm \"cho có\". Ống ăn được kiểm tra trước khi bơm, thức ăn được bơm từng chút một, dụng cụ hô hấp được xử lý ngay, người bệnh được xoay trở đúng giờ. Những việc nhỏ đến mức chẳng ai để ý, nhưng chính chúng giữ cho người bệnh khỏi viêm phổi.<\/p><p>Một hôm, người nhà một bác nằm điều trị nói với tôi rằng nhìn các cô chăm ba mình, cô thấy như họ đang chăm ông bà trong nhà vậy. Không chỉ số nào đo được câu ấy, nhưng tôi tin đó cũng là an toàn.<\/p><p>Chiều hôm ấy tôi hiểu ra rằng kiểm soát nhiễm khuẩn không thắng nhờ người giám sát giỏi. Nó thắng khi làm đúng đã thành thói quen, khi người đứng đầu tự tay lo những việc nhỏ, và khi mọi thứ được sắp đặt để làm đúng là cách dễ nhất.<\/p><p>Tôi khép nhật ký bằng một lời hứa: dám nghĩ đến ZERO, bắt đầu từ việc làm thật tốt những điều thật nhỏ.<\/p>", "a": "<svg viewBox=\"0 0 640 300\" xmlns=\"http://www.w3.org/2000/svg\" role=\"img\"><defs><linearGradient id=\"zg\" x1=\"0\" y1=\"0\" x2=\"0\" y2=\"1\"><stop offset=\"0\" stop-color=\"#dff1f2\"/><stop offset=\"1\" stop-color=\"#f4fafa\"/><\/linearGradient><\/defs><rect width=\"640\" height=\"300\" fill=\"url(#zg)\"/><circle cx=\"470\" cy=\"150\" r=\"88\" fill=\"none\" stroke=\"#136b7d\" stroke-width=\"18\" opacity=\".18\"/><text x=\"470\" y=\"172\" text-anchor=\"middle\" font-family=\"Georgia,serif\" font-size=\"64\" font-weight=\"700\" fill=\"#136b7d\" opacity=\".55\">ZERO<\/text><g transform=\"translate(120,90)\"><rect x=\"0\" y=\"30\" width=\"90\" height=\"140\" rx=\"12\" fill=\"#5fb3c2\"/><rect x=\"30\" y=\"0\" width=\"30\" height=\"34\" rx=\"4\" fill=\"#136b7d\"/><rect x=\"12\" y=\"70\" width=\"66\" height=\"50\" rx=\"6\" fill=\"#fff\" opacity=\".85\"/><text x=\"45\" y=\"102\" text-anchor=\"middle\" font-family=\"Arial\" font-size=\"18\" font-weight=\"700\" fill=\"#136b7d\">5L<\/text><\/g><g transform=\"translate(240,90)\"><rect x=\"0\" y=\"30\" width=\"90\" height=\"140\" rx=\"12\" fill=\"#2f8f9e\"/><rect x=\"30\" y=\"0\" width=\"30\" height=\"34\" rx=\"4\" fill=\"#0f4c5c\"/><rect x=\"12\" y=\"70\" width=\"66\" height=\"50\" rx=\"6\" fill=\"#fff\" opacity=\".85\"/><text x=\"45\" y=\"102\" text-anchor=\"middle\" font-family=\"Arial\" font-size=\"18\" font-weight=\"700\" fill=\"#0f4c5c\">5L<\/text><\/g><g fill=\"#8fd0da\" opacity=\".7\"><circle cx=\"360\" cy=\"70\" r=\"8\"/><circle cx=\"380\" cy=\"100\" r=\"5\"/><circle cx=\"350\" cy=\"120\" r=\"6\"/><circle cx=\"215\" cy=\"60\" r=\"5\"/><\/g><path d=\"M0,270 L640,270\" stroke=\"#136b7d\" stroke-width=\"2\" opacity=\".2\"/><\/svg>", "c": ""}, {"id": "ba-chuc-nhung-chuyen-tham-nha", "cat": "ngo", "t": "Ba Chúc, những chuyến thăm nhà", "s": "Nồi cá lóc kho, đôi mắt trong veo, và tủ sách ở xa hơn đôi chân một đứa trẻ.", "d": "20/11/2026", "m": 1, "h": "<p>Tôi vẫn nhớ những buổi chiều năm ấy, khi chiếc xe chở chúng tôi chầm chậm lăn bánh giữa cánh đồng Ba Chúc, nắng đã ngả vàng trên những hàng thốt nốt đứng lặng hai bên đường. Có hôm một con rắn trườn ngang qua, cả đoàn dừng lại, đứng yên chờ nó đi khuất vào ruộng. Phía xa là nhà mồ. Năm 1978, vùng đất hiền hòa này đã mất đi quá nhiều người.<\/p><p>Em bé tôi nhớ nhất học lớp 2. Ba mẹ em nằm ngay sau nhà, gần đến mức mỗi sáng mở mắt ra là em thấy. Bàn học của em kê sát chuồng bò. Bên cạnh có nhà người thân, nhưng phần lớn mọi việc, em đều tự lo lấy.<\/p><p>Chiều hôm đó, em nấu cá lóc kho. Tôi đứng ở cửa bếp nhìn em nhóm lửa, nêm nếm, đảo nồi cá thành thạo như một người lớn, mùi cá kho thơm khắp căn nhà nhỏ. Thỉnh thoảng em ngước lên nhìn chúng tôi, đôi mắt trong veo, không một chút than thở. Tôi cầm cuốn sổ thăm hộ trên tay, mà một lúc lâu vẫn chưa ghi được dòng nào.<\/p><p>Dự án có một tủ sách cộng đồng. Sách đã được chuẩn bị. Nhưng tủ sách ở xa lắm, xa hơn đôi chân của một đứa trẻ lớp 2 phải vừa đi học, vừa nấu cơm, vừa trông nhà.<\/p><p>Đã mười mấy năm trôi qua. Thỉnh thoảng giữa một ngày bận rộn ở bệnh viện, tôi lại nhớ mùi cá kho trong căn bếp nhỏ ấy, nhớ đôi mắt trong veo ấy, và nhớ những cuốn sách vẫn nằm yên trong tủ, chờ những đứa trẻ chưa đến được.<\/p>", "a": "<svg viewBox=\"0 0 640 300\" xmlns=\"http://www.w3.org/2000/svg\" role=\"img\"><defs><linearGradient id=\"bcs\" x1=\"0\" y1=\"0\" x2=\"0\" y2=\"1\"><stop offset=\"0\" stop-color=\"#f7d9a4\"/><stop offset=\"1\" stop-color=\"#fbeed3\"/><\/linearGradient><\/defs><rect width=\"640\" height=\"300\" fill=\"url(#bcs)\"/><circle cx=\"470\" cy=\"120\" r=\"46\" fill=\"#f4b942\" opacity=\".85\"/><path d=\"M0,210 C160,196 320,214 640,200 L640,300 L0,300Z\" fill=\"#b9d08a\"/><path d=\"M0,240 C200,226 420,250 640,236 L640,300 L0,300Z\" fill=\"#9cbf6e\"/><path d=\"M250,300 C290,262 330,236 360,214\" stroke=\"#e8d7b0\" stroke-width=\"22\" fill=\"none\" stroke-linecap=\"round\"/><g transform=\"translate(80,110) scale(1.0)\"><path d=\"M-4,0 Q0,95.0 -3,190.0\" stroke=\"#5b4636\" stroke-width=\"7\" fill=\"none\"/><path d=\"M0,0 l-46,-10\" stroke=\"#2f6b3a\" stroke-width=\"9\" stroke-linecap=\"round\"/><path d=\"M0,0 l-38,-30\" stroke=\"#2f6b3a\" stroke-width=\"9\" stroke-linecap=\"round\"/><path d=\"M0,0 l-14,-44\" stroke=\"#2f6b3a\" stroke-width=\"9\" stroke-linecap=\"round\"/><path d=\"M0,0 l14,-44\" stroke=\"#2f6b3a\" stroke-width=\"9\" stroke-linecap=\"round\"/><path d=\"M0,0 l38,-30\" stroke=\"#2f6b3a\" stroke-width=\"9\" stroke-linecap=\"round\"/><path d=\"M0,0 l46,-10\" stroke=\"#2f6b3a\" stroke-width=\"9\" stroke-linecap=\"round\"/><path d=\"M0,0 l-30,12\" stroke=\"#2f6b3a\" stroke-width=\"9\" stroke-linecap=\"round\"/><path d=\"M0,0 l30,12\" stroke=\"#2f6b3a\" stroke-width=\"9\" stroke-linecap=\"round\"/><circle r=\"10\" fill=\"#3d7d45\"/><\/g><g transform=\"translate(150,140) scale(0.85)\"><path d=\"M-4,0 Q0,80.0 -3,188.23529411764707\" stroke=\"#5b4636\" stroke-width=\"7\" fill=\"none\"/><path d=\"M0,0 l-46,-10\" stroke=\"#2f6b3a\" stroke-width=\"9\" stroke-linecap=\"round\"/><path d=\"M0,0 l-38,-30\" stroke=\"#2f6b3a\" stroke-width=\"9\" stroke-linecap=\"round\"/><path d=\"M0,0 l-14,-44\" stroke=\"#2f6b3a\" stroke-width=\"9\" stroke-linecap=\"round\"/><path d=\"M0,0 l14,-44\" stroke=\"#2f6b3a\" stroke-width=\"9\" stroke-linecap=\"round\"/><path d=\"M0,0 l38,-30\" stroke=\"#2f6b3a\" stroke-width=\"9\" stroke-linecap=\"round\"/><path d=\"M0,0 l46,-10\" stroke=\"#2f6b3a\" stroke-width=\"9\" stroke-linecap=\"round\"/><path d=\"M0,0 l-30,12\" stroke=\"#2f6b3a\" stroke-width=\"9\" stroke-linecap=\"round\"/><path d=\"M0,0 l30,12\" stroke=\"#2f6b3a\" stroke-width=\"9\" stroke-linecap=\"round\"/><circle r=\"10\" fill=\"#3d7d45\"/><\/g><g transform=\"translate(540,100) scale(1.0)\"><path d=\"M-4,0 Q0,100.0 -3,200.0\" stroke=\"#5b4636\" stroke-width=\"7\" fill=\"none\"/><path d=\"M0,0 l-46,-10\" stroke=\"#2f6b3a\" stroke-width=\"9\" stroke-linecap=\"round\"/><path d=\"M0,0 l-38,-30\" stroke=\"#2f6b3a\" stroke-width=\"9\" stroke-linecap=\"round\"/><path d=\"M0,0 l-14,-44\" stroke=\"#2f6b3a\" stroke-width=\"9\" stroke-linecap=\"round\"/><path d=\"M0,0 l14,-44\" stroke=\"#2f6b3a\" stroke-width=\"9\" stroke-linecap=\"round\"/><path d=\"M0,0 l38,-30\" stroke=\"#2f6b3a\" stroke-width=\"9\" stroke-linecap=\"round\"/><path d=\"M0,0 l46,-10\" stroke=\"#2f6b3a\" stroke-width=\"9\" stroke-linecap=\"round\"/><path d=\"M0,0 l-30,12\" stroke=\"#2f6b3a\" stroke-width=\"9\" stroke-linecap=\"round\"/><path d=\"M0,0 l30,12\" stroke=\"#2f6b3a\" stroke-width=\"9\" stroke-linecap=\"round\"/><circle r=\"10\" fill=\"#3d7d45\"/><\/g><g transform=\"translate(600,150) scale(0.8)\"><path d=\"M-4,0 Q0,75.0 -3,187.5\" stroke=\"#5b4636\" stroke-width=\"7\" fill=\"none\"/><path d=\"M0,0 l-46,-10\" stroke=\"#2f6b3a\" stroke-width=\"9\" stroke-linecap=\"round\"/><path d=\"M0,0 l-38,-30\" stroke=\"#2f6b3a\" stroke-width=\"9\" stroke-linecap=\"round\"/><path d=\"M0,0 l-14,-44\" stroke=\"#2f6b3a\" stroke-width=\"9\" stroke-linecap=\"round\"/><path d=\"M0,0 l14,-44\" stroke=\"#2f6b3a\" stroke-width=\"9\" stroke-linecap=\"round\"/><path d=\"M0,0 l38,-30\" stroke=\"#2f6b3a\" stroke-width=\"9\" stroke-linecap=\"round\"/><path d=\"M0,0 l46,-10\" stroke=\"#2f6b3a\" stroke-width=\"9\" stroke-linecap=\"round\"/><path d=\"M0,0 l-30,12\" stroke=\"#2f6b3a\" stroke-width=\"9\" stroke-linecap=\"round\"/><path d=\"M0,0 l30,12\" stroke=\"#2f6b3a\" stroke-width=\"9\" stroke-linecap=\"round\"/><circle r=\"10\" fill=\"#3d7d45\"/><\/g><g transform=\"translate(420,180) scale(0.6)\"><path d=\"M-4,0 Q0,60.0 -3,200.0\" stroke=\"#5b4636\" stroke-width=\"7\" fill=\"none\"/><path d=\"M0,0 l-46,-10\" stroke=\"#2f6b3a\" stroke-width=\"9\" stroke-linecap=\"round\"/><path d=\"M0,0 l-38,-30\" stroke=\"#2f6b3a\" stroke-width=\"9\" stroke-linecap=\"round\"/><path d=\"M0,0 l-14,-44\" stroke=\"#2f6b3a\" stroke-width=\"9\" stroke-linecap=\"round\"/><path d=\"M0,0 l14,-44\" stroke=\"#2f6b3a\" stroke-width=\"9\" stroke-linecap=\"round\"/><path d=\"M0,0 l38,-30\" stroke=\"#2f6b3a\" stroke-width=\"9\" stroke-linecap=\"round\"/><path d=\"M0,0 l46,-10\" stroke=\"#2f6b3a\" stroke-width=\"9\" stroke-linecap=\"round\"/><path d=\"M0,0 l-30,12\" stroke=\"#2f6b3a\" stroke-width=\"9\" stroke-linecap=\"round\"/><path d=\"M0,0 l30,12\" stroke=\"#2f6b3a\" stroke-width=\"9\" stroke-linecap=\"round\"/><circle r=\"10\" fill=\"#3d7d45\"/><\/g><path d=\"M300,270 q12,-8 22,0 t22,0\" stroke=\"#5b4636\" stroke-width=\"4\" fill=\"none\" stroke-linecap=\"round\"/><\/svg>", "c": ""}, {"id": "giam-sat-ve-sinh-tay", "cat": "ksnk", "t": "Từ tỷ lệ chung đến tên cụ thể: chuyện giám sát vệ sinh tay", "s": "Khi phiếu giám sát có tên người, khi có camera, và khi lãnh đạo vào cuộc.", "d": "20/11/2026", "m": 1, "h": "<p>Có một thời gian, cứ cuối tháng là tôi ngồi tổng hợp phiếu giám sát vệ sinh tay, tính tỷ lệ của từng khoa rồi gửi về. Tháng nào cũng gửi, mà con số cứ lên một chút, xuống một chút, rồi đứng yên.<\/p><p>Mãi sau tôi mới hiểu: đọc một con số chung, ai cũng nghĩ phần chưa đạt là của người khác.<\/p><h2>Khi phiếu giám sát có tên người<\/h2><p>Chúng tôi đổi cách. Người giám sát ghi rõ ai, mấy giờ, ở buồng nào, bỏ lỡ thời điểm nào, rồi gửi thẳng về khoa để nhắc. Không ai còn đứng ngoài con số được nữa, và tỷ lệ tuân thủ nhích lên rõ rệt.<\/p><h2>Khi có thêm camera<\/h2><p>Ai làm giám sát cũng biết: thấy mình đi ngang là mọi người làm rất chuẩn. Có camera, nhân viên hiểu không còn lúc nào \"thoát\" được. Lúc đầu làm vì biết mình được nhìn thấy, lâu dần thành thói quen.<\/p><h2>Và khi lãnh đạo vào cuộc<\/h2><p>Nhưng điều tôi thấm nhất là: thay đổi thật sự chỉ đến khi trưởng khoa và điều dưỡng trưởng vào cuộc, tự nhắc và tự làm gương. Khoa nào vẫn chưa chuyển thì cần ban giám đốc vào cuộc, lúc đó mới thật sự hiệu quả.<\/p><p>Một mình kiểm soát nhiễm khuẩn không thay đổi được thói quen cả bệnh viện. Mỗi cấp quản lý cần biết khi nào đến lượt mình.<\/p><h2>Mấy điều tôi luôn giữ<\/h2><ul><li>Nêu tên để nhắc, không phải để bêu tên. Phiếu chỉ gửi về khoa.<\/li><li>Camera phải minh bạch: nhân viên được biết trước và chỉ dùng cho an toàn người bệnh.<\/li><li>Khen đích danh người làm tốt, để giám sát không thành nỗi sợ.<\/li><\/ul><p>Vệ sinh tay là việc ai cũng biết. Cái còn thiếu nhiều khi chỉ là một lời nhắc đủ gần, để mỗi người thấy đó là chuyện của chính mình.<\/p>", "a": "<svg viewBox=\"0 0 640 300\" xmlns=\"http://www.w3.org/2000/svg\" role=\"img\"><rect width=\"640\" height=\"300\" fill=\"#e6f4f3\"/><circle cx=\"560\" cy=\"40\" r=\"120\" fill=\"#7fdcd2\" opacity=\".25\"/><circle cx=\"60\" cy=\"290\" r=\"110\" fill=\"#136b7d\" opacity=\".08\"/>\n<g transform=\"translate(110,40)\"><rect width=\"190\" height=\"230\" rx=\"14\" fill=\"#fff\" stroke=\"#0f4c5c\" stroke-width=\"6\"/><rect x=\"55\" y=\"-14\" width=\"80\" height=\"30\" rx=\"8\" fill=\"#0f4c5c\"/>\n<g stroke-width=\"7\" stroke-linecap=\"round\" fill=\"none\"><path d=\"M26,62 l10,10 l18,-20\" stroke=\"#136b7d\"/><path d=\"M26,112 l10,10 l18,-20\" stroke=\"#136b7d\"/><path d=\"M28,152 l22,22 M50,152 l-22,22\" stroke=\"#e8826b\"/><path d=\"M26,212 l10,10 l18,-20\" stroke=\"#136b7d\"/><\/g>\n<g fill=\"#7fdcd2\"><rect x=\"72\" y=\"58\" width=\"96\" height=\"12\" rx=\"6\"/><rect x=\"72\" y=\"108\" width=\"84\" height=\"12\" rx=\"6\"/><rect x=\"72\" y=\"158\" width=\"96\" height=\"12\" rx=\"6\" fill=\"#e8826b\" opacity=\".6\"/><rect x=\"72\" y=\"208\" width=\"70\" height=\"12\" rx=\"6\"/><\/g><\/g>\n<g transform=\"translate(370,70)\"><rect width=\"150\" height=\"80\" rx=\"14\" fill=\"#0f4c5c\"/><circle cx=\"95\" cy=\"40\" r=\"26\" fill=\"#7fdcd2\"/><circle cx=\"95\" cy=\"40\" r=\"12\" fill=\"#0f4c5c\"/><rect x=\"150\" y=\"26\" width=\"40\" height=\"28\" rx=\"6\" fill=\"#136b7d\"/><rect x=\"60\" y=\"80\" width=\"14\" height=\"60\" fill=\"#0f4c5c\"/><circle cx=\"24\" cy=\"22\" r=\"7\" fill=\"#e8826b\"/><\/g>\n<g transform=\"translate(420,220)\"><rect width=\"160\" height=\"44\" rx=\"22\" fill=\"#f4b942\"/><circle cx=\"24\" cy=\"22\" r=\"14\" fill=\"#fff\"/><rect x=\"48\" y=\"16\" width=\"90\" height=\"12\" rx=\"6\" fill=\"#fff\"/><\/g><\/svg>", "c": "img/nv-hoi-truong.jpg"}, {"id": "giam-sat-ho-tro-va-audit", "cat": "ngo", "t": "Giám sát hỗ trợ hay audit quy trình: khi nào dùng cái nào?", "s": "Một bên đi để giúp, một bên đi để soi từng bước. Hai cách bổ sung cho nhau.", "d": "20/11/2026", "m": 2, "h": "<p>Hồi làm dự án cộng đồng, tôi đi từng nhà. Vào nhà nào cũng nhìn từng chi tiết nhỏ: chỗ nấu ăn, chỗ để nước, góc học của bọn trẻ. Không ai dạy tôi rằng sau này làm kiểm soát nhiễm khuẩn và kiểm soát chất lượng cũng y như vậy. Vẫn là đi đến tận nơi, vẫn là nhìn từng chi tiết, chỉ khác là bây giờ tôi đi từng khoa.<\/p><p>Ở chỗ tôi, chúng tôi đang dùng cả hai cách đi: giám sát hỗ trợ và audit quy trình. Nhiều bạn mới hay hỏi hai cái này khác nhau chỗ nào.<\/p><h2>Giám sát hỗ trợ: đi để giúp<\/h2><p>Tôi xuống khoa, đứng xem mọi người làm, hỏi han, chỗ nào chưa đúng thì chỉ ngay tại chỗ, cùng thống nhất vài việc cần làm tiếp. Câu hỏi trong đầu là: \"Mình giúp được gì cho họ?\"<\/p><p>Tôi hay dùng cách này khi khoa mới áp dụng một quy trình, khi có nhân viên mới, hoặc khi một khoa đang gặp khó và cần người đồng hành.<\/p><h2>Audit quy trình: đi để soi từng bước<\/h2><p>Audit thì khác. Tôi cầm đúng checklist của quy trình và đi qua từng bước một:<\/p><ul><li>Bước nào làm tốt?<\/li><li>Bước nào làm chưa tốt?<\/li><li>Bước nào không thực hiện, và vì sao không thực hiện?<\/li><li>Bước nào viết ra nhưng thực tế lại chưa hợp lý?<\/li><\/ul><p>Câu hỏi \"vì sao không thực hiện\" là câu tôi quý nhất. Nhiều khi câu trả lời không phải là nhân viên lười, mà là thiếu dụng cụ, bước đó không khớp với cách khoa làm việc, hay quy trình viết chưa sát thực tế. Lúc đó, cái cần sửa là quy trình chứ không phải con người.<\/p><p>Tôi dùng audit định kỳ, nhất là với những quy trình có nguy cơ cao, hoặc sau khi một quy trình vừa được sửa để xem nó đã chạy đúng chưa.<\/p><h2>Hai cách đi cùng nhau<\/h2><p>Audit giúp mình thấy rõ chỗ nào đang vướng. Giám sát hỗ trợ giúp khoa gỡ chỗ vướng đó. Một bên như tấm bản đồ, một bên như người đi cùng.<\/p><p>Và dù đi theo cách nào, tôi vẫn giữ thói quen cũ từ những ngày đi từng nhà: đến tận nơi, nhìn tận mắt, và hỏi \"vì sao\" trước khi kết luận.<\/p>", "a": "<svg viewBox=\"0 0 640 300\" xmlns=\"http://www.w3.org/2000/svg\" role=\"img\"><rect width=\"640\" height=\"300\" fill=\"#e6f4f3\"/><circle cx=\"560\" cy=\"40\" r=\"120\" fill=\"#7fdcd2\" opacity=\".25\"/><circle cx=\"60\" cy=\"290\" r=\"110\" fill=\"#136b7d\" opacity=\".08\"/>\n<g transform=\"translate(80,60)\"><rect width=\"200\" height=\"190\" rx=\"14\" fill=\"#fff\"/>\n<g font-family=\"Be Vietnam Pro,sans-serif\" font-weight=\"800\" font-size=\"22\"><circle cx=\"30\" cy=\"36\" r=\"16\" fill=\"#136b7d\"/><text x=\"30\" y=\"44\" fill=\"#fff\" text-anchor=\"middle\">1<\/text><circle cx=\"30\" cy=\"96\" r=\"16\" fill=\"#f4b942\"/><text x=\"30\" y=\"104\" fill=\"#fff\" text-anchor=\"middle\">2<\/text><circle cx=\"30\" cy=\"156\" r=\"16\" fill=\"#e8826b\"/><text x=\"30\" y=\"164\" fill=\"#fff\" text-anchor=\"middle\">3<\/text><\/g>\n<g fill=\"#7fdcd2\"><rect x=\"60\" y=\"28\" width=\"110\" height=\"14\" rx=\"7\"/><rect x=\"60\" y=\"88\" width=\"90\" height=\"14\" rx=\"7\"/><rect x=\"60\" y=\"148\" width=\"110\" height=\"14\" rx=\"7\"/><\/g><\/g>\n<g transform=\"translate(250,150)\"><circle r=\"48\" fill=\"none\" stroke=\"#0f4c5c\" stroke-width=\"12\"/><circle r=\"38\" fill=\"#7fdcd2\" opacity=\".35\"/><path d=\"M34,34 l46,46\" stroke=\"#0f4c5c\" stroke-width=\"16\" stroke-linecap=\"round\"/><\/g>\n<g transform=\"translate(420,100)\"><circle cx=\"40\" cy=\"20\" r=\"22\" fill=\"#136b7d\"/><path d=\"M10,120 v-50 a30,30 0 0 1 60,0 v50z\" fill=\"#136b7d\"/><circle cx=\"130\" cy=\"34\" r=\"20\" fill=\"#f4b942\"/><path d=\"M104,130 v-46 a26,26 0 0 1 52,0 v46z\" fill=\"#f4b942\"/><path d=\"M66,82 q30,-20 46,6\" fill=\"none\" stroke=\"#0f4c5c\" stroke-width=\"8\" stroke-linecap=\"round\"/><path d=\"M80,0 c-6,-10 6,-18 10,-8 c4,-10 16,-2 10,8 l-10,10z\" fill=\"#e8826b\"/><\/g><\/svg>", "c": "img/nv-trao-doi-khoa.jpg"}, {"id": "binh-gom-hoa-cuoi-tuan", "cat": "tan-man", "t": "Một bình gốm, vài cành hoa cho cuối tuần", "s": "Chọn bình trước, chọn hoa sau, và nửa tiếng không nghĩ đến công việc.", "d": "20/11/2026", "m": 2, "h": "<p>Cả tuần làm việc với quy trình, số liệu và những cuộc họp. Cuối tuần, tôi thích dành một buổi sáng chọn mấy cành hoa, lấy một chiếc bình gốm ra cắm. Không cần đẹp như tiệm hoa, chỉ cần nhà có thêm một góc dịu dàng, và mình có nửa tiếng không nghĩ đến công việc.<\/p><h2>Chọn bình trước, chọn hoa sau<\/h2><p>Tôi hay nhìn chiếc bình muốn dùng tuần này trước, rồi mới nghĩ nó hợp với hoa gì.<\/p><ul><li><strong>Bình miệng hẹp, cổ cao:<\/strong> một đến ba cành dài, dáng thanh là đủ.<\/li><li><strong>Bình miệng rộng, dáng tròn:<\/strong> hợp với bó hoa đầy đặn như cúc, hồng, cát tường.<\/li><li><strong>Bình thấp như cái bát:<\/strong> cắt hoa ngắn, đặt giữa bàn ăn.<\/li><\/ul><h2>Vài mẹo nhỏ<\/h2><ul><li>Hoa cao khoảng gấp rưỡi đến gấp đôi chiều cao bình là trông cân.<\/li><li>Bình men trơn một màu hợp với gần như mọi loại hoa. Bình nhiều hoa văn thì chọn hoa tông nhẹ cho đỡ rối.<\/li><li>Ít cành mà đặt đúng chỗ nhiều khi đẹp hơn một bó lớn.<\/li><li>Cắt xéo chân cành, tỉa lá ngập nước, thay nước mỗi một hai ngày là hoa tươi lâu.<\/li><\/ul><h2>Tuần này: hồng pastel trong bình xanh lá<\/h2><figure class=\"big\"><img src=\"img/binh-xanh-la-hoa-hong.jpg\" alt=\"Bình gốm xanh lá đôi chim cắm bó hồng nhiều màu nhẹ\"><\/figure><p class=\"cap\">Chiếc bình xanh lá có đôi chim và hoa mẫu đơn nặn nổi, cắm cùng hồng trắng, hồng phấn và hồng cam. Thân bình đã nhiều màu, nên chọn hoa tông nhẹ để không bị rối. Ảnh minh họa.<\/p><p>Cắm hoa với tôi không phải là kỹ năng, mà là một cách nghỉ. Tay bận với cành, lá, nước, đầu được yên. Và cả tuần sau đó, mỗi lần đi ngang góc nhà, lại thấy lòng nhẹ đi một chút.<\/p><h2>Vài chiếc bình gốm để cùng ngắm<\/h2><p>Những chiếc bình này đã đẹp sẵn với hoa, chim nặn nổi trên thân. Để trưng không cũng đủ làm sáng một góc nhà. Nếu muốn cắm, chỉ cần vài cành lá xanh hoặc một loại hoa cùng tông màu.<\/p><div class=\"gal\"><figure><img src=\"img/binh-xanh-ngoc-doi-chim.jpg\" alt=\"Bình xanh ngọc, đôi chim trên cành\" loading=\"lazy\"><figcaption>Bình xanh ngọc, đôi chim trên cành<\/figcaption><\/figure><figure><img src=\"img/binh-xanh-la-mau-don-vang.jpg\" alt=\"Bình xanh lá, mẫu đơn vàng\" loading=\"lazy\"><figcaption>Bình xanh lá, mẫu đơn vàng<\/figcaption><\/figure><figure><img src=\"img/binh-vang-chim-cong.jpg\" alt=\"Bình vàng, chim công\" loading=\"lazy\"><figcaption>Bình vàng, chim công<\/figcaption><\/figure><figure><img src=\"img/binh-xanh-mau-don-hong.jpg\" alt=\"Bình xanh, mẫu đơn hồng\" loading=\"lazy\"><figcaption>Bình xanh, mẫu đơn hồng<\/figcaption><\/figure><figure><img src=\"img/binh-xanh-ngoc-hoa-dao.jpg\" alt=\"Bình xanh ngọc, hoa đào\" loading=\"lazy\"><figcaption>Bình xanh ngọc, hoa đào<\/figcaption><\/figure><\/div>", "a": "", "c": "img/binh-xanh-la-hoa-hong.jpg"}, {"id": "ve-sinh-tay-20-giay", "cat": "ksnk", "t": "Không có thời gian vệ sinh tay? Hãy mượn 20 giây lúc chào hỏi người bệnh", "s": "Vừa chào hỏi, xác định người bệnh, vừa sát khuẩn tay: không tốn thêm giây nào.", "d": "20/11/2026", "m": 2, "h": "<p>\"Bận quá, không kịp\" là lý do tôi nghe nhiều nhất khi hỏi vì sao bỏ qua vệ sinh tay. Và đó là lý do thật. Một điều dưỡng chăm nhiều người bệnh cùng lúc luôn cảm thấy mỗi giây đều quý.<\/p><p>Nhưng sau nhiều năm quan sát, tôi nhận ra: chúng ta không cần thêm thời gian. Chúng ta chỉ cần <strong>dùng chung<\/strong> khoảng thời gian vốn đã có.<\/p><h2>Khoảnh khắc đó là lúc chào hỏi và xác định người bệnh<\/h2><p>Mỗi lần đến bên giường, nhân viên y tế đều phải giao tiếp theo AIDET và xác định đúng người bệnh:<\/p><ul><li><strong>A<\/strong>, chào hỏi: \"Chào bác, hôm nay bác thấy trong người thế nào ạ?\"<\/li><li><strong>I<\/strong>, giới thiệu: \"Con là điều dưỡng Hà, phụ trách bác hôm nay.\"<\/li><li><strong>Xác định người bệnh<\/strong>: \"Bác cho con hỏi họ tên và năm sinh ạ\", rồi đối chiếu vòng đeo tay.<\/li><li><strong>D<\/strong> và <strong>E<\/strong>, thời gian và giải thích: \"Con sẽ thay băng cho bác, khoảng 10 phút.\"<\/li><\/ul><p>Những câu này mất khoảng 20 đến 30 giây, đúng bằng thời gian chà xát tay với dung dịch sát khuẩn tay nhanh mà Tổ chức Y tế Thế giới khuyến cáo.<\/p><h2>Vừa nói, vừa sát khuẩn tay<\/h2><p>Thay vì chào hỏi xong mới sát khuẩn tay, hãy làm cùng lúc: bóp dung dịch vào lòng bàn tay ngay khi bước tới giường, chà xát trong khi chào, giới thiệu và hỏi tên. Khi xác định xong người bệnh thì tay cũng vừa khô, sẵn sàng chạm vào người bệnh.<\/p><p>Không tốn thêm giây nào, mà còn có thêm hai lợi ích:<\/p><ul><li><strong>Người bệnh nhìn thấy.<\/strong> Họ yên tâm hơn khi thấy nhân viên y tế sát khuẩn tay ngay trước mặt mình.<\/li><li><strong>Thành thói quen gắn với hành động.<\/strong> Khi \"chào hỏi\" luôn đi kèm \"sát khuẩn tay\", một việc tự nhắc việc kia, không cần nhớ.<\/li><\/ul><h2>Để cách này làm được<\/h2><ul><li>Chai dung dịch phải ở ngay điểm chăm sóc: đầu giường, xe tiêm, hoặc chai nhỏ bỏ túi.<\/li><li>Tập vài lần trong buổi giao ban hay buổi hướng dẫn nhân viên mới, cho đến khi các động tác thành tự nhiên.<\/li><li>Điều dưỡng trưởng và bác sĩ làm mẫu trước.<\/li><\/ul><p>Không có thời gian thì mình mượn thời gian. Hai mươi giây chào hỏi cũng có thể là hai mươi giây bảo vệ người bệnh.<\/p>", "a": "<svg viewBox=\"0 0 640 300\" xmlns=\"http://www.w3.org/2000/svg\" role=\"img\"><rect width=\"640\" height=\"300\" fill=\"#e6f4f3\"/><circle cx=\"560\" cy=\"40\" r=\"120\" fill=\"#7fdcd2\" opacity=\".25\"/><circle cx=\"60\" cy=\"290\" r=\"110\" fill=\"#136b7d\" opacity=\".08\"/>\n<rect x=\"70\" y=\"70\" width=\"190\" height=\"96\" rx=\"22\" fill=\"#fff\"/><path d=\"M110,166 l-14,30 l40,-30z\" fill=\"#fff\"/>\n<text x=\"165\" y=\"128\" text-anchor=\"middle\" font-size=\"26\" font-weight=\"700\" fill=\"#0f4c5c\" font-family=\"Be Vietnam Pro,sans-serif\">Chào bác!<\/text>\n<g transform=\"translate(330,70)\"><path d=\"M40,170 C10,150 0,110 10,80 L30,30 C34,18 50,20 50,34 L48,70 L60,10 C64,-4 82,-2 82,14 L80,64 L94,6 C98,-8 116,-6 116,10 L110,70 L124,26 C128,12 146,16 144,32 L130,120 C126,160 100,180 70,180 Z\" fill=\"#f4b942\"/>\n<circle cx=\"40\" cy=\"60\" r=\"9\" fill=\"#7fdcd2\"/><circle cx=\"150\" cy=\"90\" r=\"7\" fill=\"#7fdcd2\"/><circle cx=\"120\" cy=\"150\" r=\"10\" fill=\"#fff\" opacity=\".8\"/><circle cx=\"20\" cy=\"120\" r=\"6\" fill=\"#fff\" opacity=\".8\"/><\/g>\n<g transform=\"translate(520,190)\"><circle r=\"54\" fill=\"#136b7d\"/><circle r=\"44\" fill=\"#fff\"/><path d=\"M0,0 L0,-34 A34,34 0 0 1 32,10 Z\" fill=\"#7fdcd2\"/><text y=\"14\" text-anchor=\"middle\" font-size=\"30\" font-weight=\"800\" fill=\"#0f4c5c\" font-family=\"Be Vietnam Pro,sans-serif\">20s<\/text><\/g><\/svg>", "c": ""}, {"id": "gop-y-nguoi-benh", "cat": "qlcl", "t": "Làm sao để người bệnh chịu nói thật?", "s": "Năm cách để bệnh viện nghe được góp ý thật của người bệnh và gia đình.", "d": "20/11/2026", "m": 2, "h": "<p>Hòm thư góp ý ở hành lang thường trống. Phiếu khảo sát hài lòng thì gần như tờ nào cũng \"rất hài lòng\". Không phải vì mọi thứ đều tốt, mà vì người bệnh ngại nói, sợ ảnh hưởng đến việc điều trị, hoặc nghĩ nói cũng chẳng thay đổi gì.<\/p><p>Muốn nghe được góp ý thật, bệnh viện phải chủ động đi hỏi, và hỏi đúng cách.<\/p><h2>1. Hỏi đúng lúc<\/h2><ul><li><strong>Trước khi ra viện, không phải lúc đang điều trị căng thẳng.<\/strong> Người bệnh đã trải qua đủ hành trình và bớt lo bị ảnh hưởng.<\/li><li><strong>Gọi điện sau ra viện vài ngày.<\/strong> Ở nhà, người bệnh nói thoải mái hơn nhiều so với khi còn nằm trên giường bệnh.<\/li><\/ul><h2>2. Hỏi đúng người<\/h2><p>Người đi hỏi không nên là chính người vừa chăm sóc họ. Một nhân viên phòng Quản lý chất lượng hay chăm sóc khách hàng, giới thiệu rõ \"tôi không thuộc khoa điều trị\", sẽ nghe được nhiều hơn.<\/p><h2>3. Hỏi câu mở, câu cụ thể<\/h2><p>\"Anh chị có hài lòng không?\" gần như luôn nhận câu \"có\". Thay vào đó:<\/p><ul><li>\"Nếu được thay đổi một điều trong lần nằm viện này, anh chị muốn thay đổi điều gì?\"<\/li><li>\"Có lúc nào anh chị cảm thấy lo lắng hoặc không được giải thích rõ không?\"<\/li><li>\"Ai ở đây đã làm anh chị thấy được quan tâm?\" (câu này cho ta cả lời khen)<\/li><\/ul><h2>4. Mở nhiều kênh, dễ dùng<\/h2><ul><li>Mã QR dán ở đầu giường, phòng chờ, hóa đơn, dẫn đến vài câu hỏi ngắn, có thể ẩn danh.<\/li><li>Số điện thoại hoặc Zalo riêng cho góp ý, có người trả lời thật.<\/li><li>Ứng dụng (app) của bệnh viện dành cho người bệnh, có mục nhắn tin góp ý trực tiếp ngay trên app. Người bệnh nhắn lúc nào cũng được, kể cả khi đã về nhà, và bệnh viện phản hồi lại ngay trong app.<\/li><li>Đi buồng lắng nghe: định kỳ đến từng khoa, hỏi thăm trực tiếp vài người bệnh.<\/li><li>Theo dõi đánh giá trên mạng xã hội và bản đồ trực tuyến, nơi người bệnh thường nói thật nhất.<\/li><\/ul><h2>5. Cho họ thấy góp ý có kết quả<\/h2><p>Một tấm bảng nhỏ ở sảnh ghi \"Bạn đã góp ý, chúng tôi đã thay đổi\", kèm vài ví dụ cụ thể. Khi người bệnh tin rằng nói ra có ích, họ sẽ nói nhiều hơn.<\/p><p>Góp ý của người bệnh không tự đến. Bệnh viện phải tạo ra cơ hội, sự an toàn và niềm tin để họ dám nói.<\/p>", "a": "<svg viewBox=\"0 0 640 300\" xmlns=\"http://www.w3.org/2000/svg\" role=\"img\"><rect width=\"640\" height=\"300\" fill=\"#e6f4f3\"/><circle cx=\"560\" cy=\"40\" r=\"120\" fill=\"#7fdcd2\" opacity=\".25\"/><circle cx=\"60\" cy=\"290\" r=\"110\" fill=\"#136b7d\" opacity=\".08\"/>\n<rect x=\"240\" y=\"30\" width=\"160\" height=\"250\" rx=\"26\" fill=\"#0f4c5c\"/><rect x=\"252\" y=\"50\" width=\"136\" height=\"210\" rx=\"12\" fill=\"#fff\"/>\n<rect x=\"264\" y=\"66\" width=\"96\" height=\"30\" rx=\"12\" fill=\"#7fdcd2\"/><rect x=\"290\" y=\"106\" width=\"86\" height=\"30\" rx=\"12\" fill=\"#136b7d\"/>\n<rect x=\"264\" y=\"146\" width=\"104\" height=\"30\" rx=\"12\" fill=\"#7fdcd2\"/><path d=\"M320,226 c-14,-16 -34,-4 -20,14 l20,18 l20,-18 c14,-18 -6,-30 -20,-14z\" fill=\"#e8826b\"/>\n<g transform=\"translate(70,90)\" fill=\"#0f4c5c\"><rect width=\"110\" height=\"110\" rx=\"10\" fill=\"#fff\"/><rect x=\"12\" y=\"12\" width=\"30\" height=\"30\"/><rect x=\"68\" y=\"12\" width=\"30\" height=\"30\"/><rect x=\"12\" y=\"68\" width=\"30\" height=\"30\"/><rect x=\"56\" y=\"56\" width=\"12\" height=\"12\"/><rect x=\"76\" y=\"76\" width=\"22\" height=\"12\"/><rect x=\"56\" y=\"86\" width=\"12\" height=\"12\"/><\/g>\n<g transform=\"translate(460,80)\"><rect width=\"120\" height=\"140\" rx=\"10\" fill=\"#f4b942\"/><rect x=\"20\" y=\"-14\" width=\"80\" height=\"20\" rx=\"6\" fill=\"#e8826b\"/><path d=\"M60,60 l0,40\" stroke=\"#fff\" stroke-width=\"10\" stroke-linecap=\"round\"/><rect x=\"40\" y=\"36\" width=\"40\" height=\"10\" rx=\"5\" fill=\"#fff\"/><\/g><\/svg>", "c": ""}];
-  const upcoming=[];
+  const pro=new Set(['ksnk','qlcl','cai-tien','ngo']);
+  const posts=[{"id": "hai-can-nuoc-rua-tay-giac-mo-zero", "cat": "ksnk", "t": "Hai can nước rửa tay và giấc mơ ZERO", "s": "Một trang nhật ký cũ về một khoa Hồi sức, một người trưởng khoa lo từng việc nhỏ, và lời hứa dám nghĩ đến con số không.", "d": "26/11/2026", "m": 2, "h": "<p class=\"cap\">Một trang nhật ký cũ, viết ngày 26/3/2018, vào một buổi chiều nhiều hy vọng.<\/p><p>Có lần tôi đọc được Targeting Zero, chiến dịch đưa nhiễm khuẩn bệnh viện về con số không ở Mỹ. Tôi ngưỡng mộ, nhưng chưa từng dám nghĩ ở đây cũng làm được.<\/p><p>Rồi một khoa Hồi sức mở cửa. Tháng đầu, mỗi ngày chỉ vài người bệnh, vậy mà khoa đã dùng sang can sát khuẩn tay thứ hai. Mười lít, tức là hơn trăm lần bàn tay được làm sạch mỗi ngày. Tôi đứng ở góc khoa rất lâu. Ai cũng sát khuẩn tay trước và sau khi chạm vào người bệnh. Không ai nhắc, cũng không ai đang bị giám sát.<\/p><p>Mỗi ngày, bệnh viện có gần 1.000 lượt người bệnh đến khám. Nắm cửa, nút thang máy, bàn phím, điện thoại, đâu cũng có thể là nơi vi khuẩn trú ngụ. Vậy mà trong khoa, từ không khí phòng đến sàn, giường, bàn, mọi thứ đều được chăm chút ngay từ đầu. Tôi tự hỏi: nếu những việc ấy đã làm được, tại sao chúng ta không dám nghĩ đến ZERO?<\/p><p>Điều tôi nhớ nhất là người trưởng khoa. Anh lo đến từng việc nhỏ: cái giá sát khuẩn tay đặt ở đâu, cái bàn để bộ hút đờm ra sao, cái giá nhỏ treo dây máy thở thế nào. Việc gì anh cũng bàn kỹ với cả khoa, sao cho điều dưỡng thuận tay mà vẫn sạch. Tôi nhớ những lần chạy xuống khoa, cầm thước đo từng cái giá, rồi lại cùng anh ngồi bàn tiếp. Có một người đứng đầu như vậy, những việc nhỏ không bao giờ bị xem là nhỏ.<\/p><p>Ở khoa ấy, không việc gì được làm \"cho có\". Ống ăn được kiểm tra trước khi bơm, thức ăn được bơm từng chút một, dụng cụ hô hấp được xử lý ngay, người bệnh được xoay trở đúng giờ. Những việc nhỏ đến mức chẳng ai để ý, nhưng chính chúng giữ cho người bệnh khỏi viêm phổi.<\/p><p>Một hôm, người nhà một bác nằm điều trị nói với tôi rằng nhìn các cô chăm ba mình, cô thấy như họ đang chăm ông bà trong nhà vậy. Không chỉ số nào đo được câu ấy, nhưng tôi tin đó cũng là an toàn.<\/p><p>Chiều hôm ấy tôi hiểu ra rằng kiểm soát nhiễm khuẩn không thắng nhờ người giám sát giỏi. Nó thắng khi làm đúng đã thành thói quen, khi người đứng đầu tự tay lo những việc nhỏ, và khi mọi thứ được sắp đặt để làm đúng là cách dễ nhất.<\/p><p>Tôi khép nhật ký bằng một lời hứa: dám nghĩ đến ZERO, bắt đầu từ việc làm thật tốt những điều thật nhỏ.<\/p>", "a": "<svg viewBox=\"0 0 640 300\" xmlns=\"http://www.w3.org/2000/svg\" role=\"img\"><defs><linearGradient id=\"zg\" x1=\"0\" y1=\"0\" x2=\"0\" y2=\"1\"><stop offset=\"0\" stop-color=\"#dff1f2\"/><stop offset=\"1\" stop-color=\"#f4fafa\"/><\/linearGradient><\/defs><rect width=\"640\" height=\"300\" fill=\"url(#zg)\"/><circle cx=\"470\" cy=\"150\" r=\"88\" fill=\"none\" stroke=\"#136b7d\" stroke-width=\"18\" opacity=\".18\"/><text x=\"470\" y=\"172\" text-anchor=\"middle\" font-family=\"Georgia,serif\" font-size=\"64\" font-weight=\"700\" fill=\"#136b7d\" opacity=\".55\">ZERO<\/text><g transform=\"translate(120,90)\"><rect x=\"0\" y=\"30\" width=\"90\" height=\"140\" rx=\"12\" fill=\"#5fb3c2\"/><rect x=\"30\" y=\"0\" width=\"30\" height=\"34\" rx=\"4\" fill=\"#136b7d\"/><rect x=\"12\" y=\"70\" width=\"66\" height=\"50\" rx=\"6\" fill=\"#fff\" opacity=\".85\"/><text x=\"45\" y=\"102\" text-anchor=\"middle\" font-family=\"Arial\" font-size=\"18\" font-weight=\"700\" fill=\"#136b7d\">5L<\/text><\/g><g transform=\"translate(240,90)\"><rect x=\"0\" y=\"30\" width=\"90\" height=\"140\" rx=\"12\" fill=\"#2f8f9e\"/><rect x=\"30\" y=\"0\" width=\"30\" height=\"34\" rx=\"4\" fill=\"#0f4c5c\"/><rect x=\"12\" y=\"70\" width=\"66\" height=\"50\" rx=\"6\" fill=\"#fff\" opacity=\".85\"/><text x=\"45\" y=\"102\" text-anchor=\"middle\" font-family=\"Arial\" font-size=\"18\" font-weight=\"700\" fill=\"#0f4c5c\">5L<\/text><\/g><g fill=\"#8fd0da\" opacity=\".7\"><circle cx=\"360\" cy=\"70\" r=\"8\"/><circle cx=\"380\" cy=\"100\" r=\"5\"/><circle cx=\"350\" cy=\"120\" r=\"6\"/><circle cx=\"215\" cy=\"60\" r=\"5\"/><\/g><path d=\"M0,270 L640,270\" stroke=\"#136b7d\" stroke-width=\"2\" opacity=\".2\"/><\/svg>", "c": "", "tags": ["#KiemSoatNhiemKhuan", "#VeSinhTay", "#TargetingZero", "#AnToanNguoiBenh", "#CamNguyen_ChatLuongYTe"]}, {"id": "ba-chuc-nhung-chuyen-tham-nha", "cat": "ngo", "t": "Ba Chúc, những chuyến thăm nhà", "s": "Nồi cá lóc kho, đôi mắt trong veo, và tủ sách ở xa hơn đôi chân một đứa trẻ.", "d": "20/11/2026", "m": 1, "h": "<p>Tôi vẫn nhớ những buổi chiều năm ấy, khi chiếc xe chở chúng tôi chầm chậm lăn bánh giữa cánh đồng Ba Chúc, nắng đã ngả vàng trên những hàng thốt nốt đứng lặng hai bên đường. Có hôm một con rắn trườn ngang qua, cả đoàn dừng lại, đứng yên chờ nó đi khuất vào ruộng. Phía xa là nhà mồ. Năm 1978, vùng đất hiền hòa này đã mất đi quá nhiều người.<\/p><p>Em bé tôi nhớ nhất học lớp 2. Ba mẹ em nằm ngay sau nhà, gần đến mức mỗi sáng mở mắt ra là em thấy. Bàn học của em kê sát chuồng bò. Bên cạnh có nhà người thân, nhưng phần lớn mọi việc, em đều tự lo lấy.<\/p><p>Chiều hôm đó, em nấu cá lóc kho. Tôi đứng ở cửa bếp nhìn em nhóm lửa, nêm nếm, đảo nồi cá thành thạo như một người lớn, mùi cá kho thơm khắp căn nhà nhỏ. Thỉnh thoảng em ngước lên nhìn chúng tôi, đôi mắt trong veo, không một chút than thở. Tôi cầm cuốn sổ thăm hộ trên tay, mà một lúc lâu vẫn chưa ghi được dòng nào.<\/p><p>Dự án có một tủ sách cộng đồng. Sách đã được chuẩn bị. Nhưng tủ sách ở xa lắm, xa hơn đôi chân của một đứa trẻ lớp 2 phải vừa đi học, vừa nấu cơm, vừa trông nhà.<\/p><p>Đã mười mấy năm trôi qua. Thỉnh thoảng giữa một ngày bận rộn ở bệnh viện, tôi lại nhớ mùi cá kho trong căn bếp nhỏ ấy, nhớ đôi mắt trong veo ấy, và nhớ những cuốn sách vẫn nằm yên trong tủ, chờ những đứa trẻ chưa đến được.<\/p>", "a": "<svg viewBox=\"0 0 640 300\" xmlns=\"http://www.w3.org/2000/svg\" role=\"img\"><defs><linearGradient id=\"bcs\" x1=\"0\" y1=\"0\" x2=\"0\" y2=\"1\"><stop offset=\"0\" stop-color=\"#f7d9a4\"/><stop offset=\"1\" stop-color=\"#fbeed3\"/><\/linearGradient><\/defs><rect width=\"640\" height=\"300\" fill=\"url(#bcs)\"/><circle cx=\"470\" cy=\"120\" r=\"46\" fill=\"#f4b942\" opacity=\".85\"/><path d=\"M0,210 C160,196 320,214 640,200 L640,300 L0,300Z\" fill=\"#b9d08a\"/><path d=\"M0,240 C200,226 420,250 640,236 L640,300 L0,300Z\" fill=\"#9cbf6e\"/><path d=\"M250,300 C290,262 330,236 360,214\" stroke=\"#e8d7b0\" stroke-width=\"22\" fill=\"none\" stroke-linecap=\"round\"/><g transform=\"translate(80,110) scale(1.0)\"><path d=\"M-4,0 Q0,95.0 -3,190.0\" stroke=\"#5b4636\" stroke-width=\"7\" fill=\"none\"/><path d=\"M0,0 l-46,-10\" stroke=\"#2f6b3a\" stroke-width=\"9\" stroke-linecap=\"round\"/><path d=\"M0,0 l-38,-30\" stroke=\"#2f6b3a\" stroke-width=\"9\" stroke-linecap=\"round\"/><path d=\"M0,0 l-14,-44\" stroke=\"#2f6b3a\" stroke-width=\"9\" stroke-linecap=\"round\"/><path d=\"M0,0 l14,-44\" stroke=\"#2f6b3a\" stroke-width=\"9\" stroke-linecap=\"round\"/><path d=\"M0,0 l38,-30\" stroke=\"#2f6b3a\" stroke-width=\"9\" stroke-linecap=\"round\"/><path d=\"M0,0 l46,-10\" stroke=\"#2f6b3a\" stroke-width=\"9\" stroke-linecap=\"round\"/><path d=\"M0,0 l-30,12\" stroke=\"#2f6b3a\" stroke-width=\"9\" stroke-linecap=\"round\"/><path d=\"M0,0 l30,12\" stroke=\"#2f6b3a\" stroke-width=\"9\" stroke-linecap=\"round\"/><circle r=\"10\" fill=\"#3d7d45\"/><\/g><g transform=\"translate(150,140) scale(0.85)\"><path d=\"M-4,0 Q0,80.0 -3,188.23529411764707\" stroke=\"#5b4636\" stroke-width=\"7\" fill=\"none\"/><path d=\"M0,0 l-46,-10\" stroke=\"#2f6b3a\" stroke-width=\"9\" stroke-linecap=\"round\"/><path d=\"M0,0 l-38,-30\" stroke=\"#2f6b3a\" stroke-width=\"9\" stroke-linecap=\"round\"/><path d=\"M0,0 l-14,-44\" stroke=\"#2f6b3a\" stroke-width=\"9\" stroke-linecap=\"round\"/><path d=\"M0,0 l14,-44\" stroke=\"#2f6b3a\" stroke-width=\"9\" stroke-linecap=\"round\"/><path d=\"M0,0 l38,-30\" stroke=\"#2f6b3a\" stroke-width=\"9\" stroke-linecap=\"round\"/><path d=\"M0,0 l46,-10\" stroke=\"#2f6b3a\" stroke-width=\"9\" stroke-linecap=\"round\"/><path d=\"M0,0 l-30,12\" stroke=\"#2f6b3a\" stroke-width=\"9\" stroke-linecap=\"round\"/><path d=\"M0,0 l30,12\" stroke=\"#2f6b3a\" stroke-width=\"9\" stroke-linecap=\"round\"/><circle r=\"10\" fill=\"#3d7d45\"/><\/g><g transform=\"translate(540,100) scale(1.0)\"><path d=\"M-4,0 Q0,100.0 -3,200.0\" stroke=\"#5b4636\" stroke-width=\"7\" fill=\"none\"/><path d=\"M0,0 l-46,-10\" stroke=\"#2f6b3a\" stroke-width=\"9\" stroke-linecap=\"round\"/><path d=\"M0,0 l-38,-30\" stroke=\"#2f6b3a\" stroke-width=\"9\" stroke-linecap=\"round\"/><path d=\"M0,0 l-14,-44\" stroke=\"#2f6b3a\" stroke-width=\"9\" stroke-linecap=\"round\"/><path d=\"M0,0 l14,-44\" stroke=\"#2f6b3a\" stroke-width=\"9\" stroke-linecap=\"round\"/><path d=\"M0,0 l38,-30\" stroke=\"#2f6b3a\" stroke-width=\"9\" stroke-linecap=\"round\"/><path d=\"M0,0 l46,-10\" stroke=\"#2f6b3a\" stroke-width=\"9\" stroke-linecap=\"round\"/><path d=\"M0,0 l-30,12\" stroke=\"#2f6b3a\" stroke-width=\"9\" stroke-linecap=\"round\"/><path d=\"M0,0 l30,12\" stroke=\"#2f6b3a\" stroke-width=\"9\" stroke-linecap=\"round\"/><circle r=\"10\" fill=\"#3d7d45\"/><\/g><g transform=\"translate(600,150) scale(0.8)\"><path d=\"M-4,0 Q0,75.0 -3,187.5\" stroke=\"#5b4636\" stroke-width=\"7\" fill=\"none\"/><path d=\"M0,0 l-46,-10\" stroke=\"#2f6b3a\" stroke-width=\"9\" stroke-linecap=\"round\"/><path d=\"M0,0 l-38,-30\" stroke=\"#2f6b3a\" stroke-width=\"9\" stroke-linecap=\"round\"/><path d=\"M0,0 l-14,-44\" stroke=\"#2f6b3a\" stroke-width=\"9\" stroke-linecap=\"round\"/><path d=\"M0,0 l14,-44\" stroke=\"#2f6b3a\" stroke-width=\"9\" stroke-linecap=\"round\"/><path d=\"M0,0 l38,-30\" stroke=\"#2f6b3a\" stroke-width=\"9\" stroke-linecap=\"round\"/><path d=\"M0,0 l46,-10\" stroke=\"#2f6b3a\" stroke-width=\"9\" stroke-linecap=\"round\"/><path d=\"M0,0 l-30,12\" stroke=\"#2f6b3a\" stroke-width=\"9\" stroke-linecap=\"round\"/><path d=\"M0,0 l30,12\" stroke=\"#2f6b3a\" stroke-width=\"9\" stroke-linecap=\"round\"/><circle r=\"10\" fill=\"#3d7d45\"/><\/g><g transform=\"translate(420,180) scale(0.6)\"><path d=\"M-4,0 Q0,60.0 -3,200.0\" stroke=\"#5b4636\" stroke-width=\"7\" fill=\"none\"/><path d=\"M0,0 l-46,-10\" stroke=\"#2f6b3a\" stroke-width=\"9\" stroke-linecap=\"round\"/><path d=\"M0,0 l-38,-30\" stroke=\"#2f6b3a\" stroke-width=\"9\" stroke-linecap=\"round\"/><path d=\"M0,0 l-14,-44\" stroke=\"#2f6b3a\" stroke-width=\"9\" stroke-linecap=\"round\"/><path d=\"M0,0 l14,-44\" stroke=\"#2f6b3a\" stroke-width=\"9\" stroke-linecap=\"round\"/><path d=\"M0,0 l38,-30\" stroke=\"#2f6b3a\" stroke-width=\"9\" stroke-linecap=\"round\"/><path d=\"M0,0 l46,-10\" stroke=\"#2f6b3a\" stroke-width=\"9\" stroke-linecap=\"round\"/><path d=\"M0,0 l-30,12\" stroke=\"#2f6b3a\" stroke-width=\"9\" stroke-linecap=\"round\"/><path d=\"M0,0 l30,12\" stroke=\"#2f6b3a\" stroke-width=\"9\" stroke-linecap=\"round\"/><circle r=\"10\" fill=\"#3d7d45\"/><\/g><path d=\"M300,270 q12,-8 22,0 t22,0\" stroke=\"#5b4636\" stroke-width=\"4\" fill=\"none\" stroke-linecap=\"round\"/><\/svg>", "c": "", "tags": ["#GhiChepNGO", "#YTeCongDong", "#BaChuc", "#CamNguyen_ChatLuongYTe"]}, {"id": "giam-sat-ve-sinh-tay", "cat": "ksnk", "t": "Từ tỷ lệ chung đến tên cụ thể: chuyện giám sát vệ sinh tay", "s": "Khi phiếu giám sát có tên người, khi có camera, và khi lãnh đạo vào cuộc.", "d": "20/11/2026", "m": 1, "h": "<p>Có một thời gian, cứ cuối tháng là tôi ngồi tổng hợp phiếu giám sát vệ sinh tay, tính tỷ lệ của từng khoa rồi gửi về. Tháng nào cũng gửi, mà con số cứ lên một chút, xuống một chút, rồi đứng yên.<\/p><p>Mãi sau tôi mới hiểu: đọc một con số chung, ai cũng nghĩ phần chưa đạt là của người khác.<\/p><h2>Khi phiếu giám sát có tên người<\/h2><p>Chúng tôi đổi cách. Người giám sát ghi rõ ai, mấy giờ, ở buồng nào, bỏ lỡ thời điểm nào, rồi gửi thẳng về khoa để nhắc. Không ai còn đứng ngoài con số được nữa, và tỷ lệ tuân thủ nhích lên rõ rệt.<\/p><h2>Khi có thêm camera<\/h2><p>Ai làm giám sát cũng biết: thấy mình đi ngang là mọi người làm rất chuẩn. Có camera, nhân viên hiểu không còn lúc nào \"thoát\" được. Lúc đầu làm vì biết mình được nhìn thấy, lâu dần thành thói quen.<\/p><h2>Và khi lãnh đạo vào cuộc<\/h2><p>Nhưng điều tôi thấm nhất là: thay đổi thật sự chỉ đến khi trưởng khoa và điều dưỡng trưởng vào cuộc, tự nhắc và tự làm gương. Khoa nào vẫn chưa chuyển thì cần ban giám đốc vào cuộc, lúc đó mới thật sự hiệu quả.<\/p><p>Một mình kiểm soát nhiễm khuẩn không thay đổi được thói quen cả bệnh viện. Mỗi cấp quản lý cần biết khi nào đến lượt mình.<\/p><h2>Mấy điều tôi luôn giữ<\/h2><ul><li>Nêu tên để nhắc, không phải để bêu tên. Phiếu chỉ gửi về khoa.<\/li><li>Camera phải minh bạch: nhân viên được biết trước và chỉ dùng cho an toàn người bệnh.<\/li><li>Khen đích danh người làm tốt, để giám sát không thành nỗi sợ.<\/li><\/ul><p>Vệ sinh tay là việc ai cũng biết. Cái còn thiếu nhiều khi chỉ là một lời nhắc đủ gần, để mỗi người thấy đó là chuyện của chính mình.<\/p>", "a": "<svg viewBox=\"0 0 640 300\" xmlns=\"http://www.w3.org/2000/svg\" role=\"img\"><rect width=\"640\" height=\"300\" fill=\"#e6f4f3\"/><circle cx=\"560\" cy=\"40\" r=\"120\" fill=\"#7fdcd2\" opacity=\".25\"/><circle cx=\"60\" cy=\"290\" r=\"110\" fill=\"#136b7d\" opacity=\".08\"/>\n<g transform=\"translate(110,40)\"><rect width=\"190\" height=\"230\" rx=\"14\" fill=\"#fff\" stroke=\"#0f4c5c\" stroke-width=\"6\"/><rect x=\"55\" y=\"-14\" width=\"80\" height=\"30\" rx=\"8\" fill=\"#0f4c5c\"/>\n<g stroke-width=\"7\" stroke-linecap=\"round\" fill=\"none\"><path d=\"M26,62 l10,10 l18,-20\" stroke=\"#136b7d\"/><path d=\"M26,112 l10,10 l18,-20\" stroke=\"#136b7d\"/><path d=\"M28,152 l22,22 M50,152 l-22,22\" stroke=\"#e8826b\"/><path d=\"M26,212 l10,10 l18,-20\" stroke=\"#136b7d\"/><\/g>\n<g fill=\"#7fdcd2\"><rect x=\"72\" y=\"58\" width=\"96\" height=\"12\" rx=\"6\"/><rect x=\"72\" y=\"108\" width=\"84\" height=\"12\" rx=\"6\"/><rect x=\"72\" y=\"158\" width=\"96\" height=\"12\" rx=\"6\" fill=\"#e8826b\" opacity=\".6\"/><rect x=\"72\" y=\"208\" width=\"70\" height=\"12\" rx=\"6\"/><\/g><\/g>\n<g transform=\"translate(370,70)\"><rect width=\"150\" height=\"80\" rx=\"14\" fill=\"#0f4c5c\"/><circle cx=\"95\" cy=\"40\" r=\"26\" fill=\"#7fdcd2\"/><circle cx=\"95\" cy=\"40\" r=\"12\" fill=\"#0f4c5c\"/><rect x=\"150\" y=\"26\" width=\"40\" height=\"28\" rx=\"6\" fill=\"#136b7d\"/><rect x=\"60\" y=\"80\" width=\"14\" height=\"60\" fill=\"#0f4c5c\"/><circle cx=\"24\" cy=\"22\" r=\"7\" fill=\"#e8826b\"/><\/g>\n<g transform=\"translate(420,220)\"><rect width=\"160\" height=\"44\" rx=\"22\" fill=\"#f4b942\"/><circle cx=\"24\" cy=\"22\" r=\"14\" fill=\"#fff\"/><rect x=\"48\" y=\"16\" width=\"90\" height=\"12\" rx=\"6\" fill=\"#fff\"/><\/g><\/svg>", "c": "img/nv-hoi-truong.jpg", "tags": ["#KiemSoatNhiemKhuan", "#VeSinhTay", "#GiamSat", "#DuLieuChatLuong", "#CamNguyen_ChatLuongYTe"]}, {"id": "giam-sat-ho-tro-va-audit", "cat": "ngo", "t": "Giám sát hỗ trợ hay audit quy trình: khi nào dùng cái nào?", "s": "Một bên đi để giúp, một bên đi để soi từng bước. Hai cách bổ sung cho nhau.", "d": "20/11/2026", "m": 2, "h": "<p>Hồi làm dự án cộng đồng, tôi đi từng nhà. Vào nhà nào cũng nhìn từng chi tiết nhỏ: chỗ nấu ăn, chỗ để nước, góc học của bọn trẻ. Không ai dạy tôi rằng sau này làm kiểm soát nhiễm khuẩn và kiểm soát chất lượng cũng y như vậy. Vẫn là đi đến tận nơi, vẫn là nhìn từng chi tiết, chỉ khác là bây giờ tôi đi từng khoa.<\/p><p>Ở chỗ tôi, chúng tôi đang dùng cả hai cách đi: giám sát hỗ trợ và audit quy trình. Nhiều bạn mới hay hỏi hai cái này khác nhau chỗ nào.<\/p><h2>Giám sát hỗ trợ: đi để giúp<\/h2><p>Tôi xuống khoa, đứng xem mọi người làm, hỏi han, chỗ nào chưa đúng thì chỉ ngay tại chỗ, cùng thống nhất vài việc cần làm tiếp. Câu hỏi trong đầu là: \"Mình giúp được gì cho họ?\"<\/p><p>Tôi hay dùng cách này khi khoa mới áp dụng một quy trình, khi có nhân viên mới, hoặc khi một khoa đang gặp khó và cần người đồng hành.<\/p><h2>Audit quy trình: đi để soi từng bước<\/h2><p>Audit thì khác. Tôi cầm đúng checklist của quy trình và đi qua từng bước một:<\/p><ul><li>Bước nào làm tốt?<\/li><li>Bước nào làm chưa tốt?<\/li><li>Bước nào không thực hiện, và vì sao không thực hiện?<\/li><li>Bước nào viết ra nhưng thực tế lại chưa hợp lý?<\/li><\/ul><p>Câu hỏi \"vì sao không thực hiện\" là câu tôi quý nhất. Nhiều khi câu trả lời không phải là nhân viên lười, mà là thiếu dụng cụ, bước đó không khớp với cách khoa làm việc, hay quy trình viết chưa sát thực tế. Lúc đó, cái cần sửa là quy trình chứ không phải con người.<\/p><p>Tôi dùng audit định kỳ, nhất là với những quy trình có nguy cơ cao, hoặc sau khi một quy trình vừa được sửa để xem nó đã chạy đúng chưa.<\/p><h2>Hai cách đi cùng nhau<\/h2><p>Audit giúp mình thấy rõ chỗ nào đang vướng. Giám sát hỗ trợ giúp khoa gỡ chỗ vướng đó. Một bên như tấm bản đồ, một bên như người đi cùng.<\/p><p>Và dù đi theo cách nào, tôi vẫn giữ thói quen cũ từ những ngày đi từng nhà: đến tận nơi, nhìn tận mắt, và hỏi \"vì sao\" trước khi kết luận.<\/p>", "a": "<svg viewBox=\"0 0 640 300\" xmlns=\"http://www.w3.org/2000/svg\" role=\"img\"><rect width=\"640\" height=\"300\" fill=\"#e6f4f3\"/><circle cx=\"560\" cy=\"40\" r=\"120\" fill=\"#7fdcd2\" opacity=\".25\"/><circle cx=\"60\" cy=\"290\" r=\"110\" fill=\"#136b7d\" opacity=\".08\"/>\n<g transform=\"translate(80,60)\"><rect width=\"200\" height=\"190\" rx=\"14\" fill=\"#fff\"/>\n<g font-family=\"Be Vietnam Pro,sans-serif\" font-weight=\"800\" font-size=\"22\"><circle cx=\"30\" cy=\"36\" r=\"16\" fill=\"#136b7d\"/><text x=\"30\" y=\"44\" fill=\"#fff\" text-anchor=\"middle\">1<\/text><circle cx=\"30\" cy=\"96\" r=\"16\" fill=\"#f4b942\"/><text x=\"30\" y=\"104\" fill=\"#fff\" text-anchor=\"middle\">2<\/text><circle cx=\"30\" cy=\"156\" r=\"16\" fill=\"#e8826b\"/><text x=\"30\" y=\"164\" fill=\"#fff\" text-anchor=\"middle\">3<\/text><\/g>\n<g fill=\"#7fdcd2\"><rect x=\"60\" y=\"28\" width=\"110\" height=\"14\" rx=\"7\"/><rect x=\"60\" y=\"88\" width=\"90\" height=\"14\" rx=\"7\"/><rect x=\"60\" y=\"148\" width=\"110\" height=\"14\" rx=\"7\"/><\/g><\/g>\n<g transform=\"translate(250,150)\"><circle r=\"48\" fill=\"none\" stroke=\"#0f4c5c\" stroke-width=\"12\"/><circle r=\"38\" fill=\"#7fdcd2\" opacity=\".35\"/><path d=\"M34,34 l46,46\" stroke=\"#0f4c5c\" stroke-width=\"16\" stroke-linecap=\"round\"/><\/g>\n<g transform=\"translate(420,100)\"><circle cx=\"40\" cy=\"20\" r=\"22\" fill=\"#136b7d\"/><path d=\"M10,120 v-50 a30,30 0 0 1 60,0 v50z\" fill=\"#136b7d\"/><circle cx=\"130\" cy=\"34\" r=\"20\" fill=\"#f4b942\"/><path d=\"M104,130 v-46 a26,26 0 0 1 52,0 v46z\" fill=\"#f4b942\"/><path d=\"M66,82 q30,-20 46,6\" fill=\"none\" stroke=\"#0f4c5c\" stroke-width=\"8\" stroke-linecap=\"round\"/><path d=\"M80,0 c-6,-10 6,-18 10,-8 c4,-10 16,-2 10,8 l-10,10z\" fill=\"#e8826b\"/><\/g><\/svg>", "c": "img/nv-trao-doi-khoa.jpg", "tags": ["#GiamSatHoTro", "#AuditQuyTrinh", "#QuanLyChatLuong", "#Gemba", "#CamNguyen_ChatLuongYTe"]}, {"id": "binh-gom-hoa-cuoi-tuan", "cat": "tan-man", "t": "Một bình gốm, vài cành hoa cho cuối tuần", "s": "Chọn bình trước, chọn hoa sau, và nửa tiếng không nghĩ đến công việc.", "d": "20/11/2026", "m": 2, "h": "<p>Cả tuần làm việc với quy trình, số liệu và những cuộc họp. Cuối tuần, tôi thích dành một buổi sáng chọn mấy cành hoa, lấy một chiếc bình gốm ra cắm. Không cần đẹp như tiệm hoa, chỉ cần nhà có thêm một góc dịu dàng, và mình có nửa tiếng không nghĩ đến công việc.<\/p><h2>Chọn bình trước, chọn hoa sau<\/h2><p>Tôi hay nhìn chiếc bình muốn dùng tuần này trước, rồi mới nghĩ nó hợp với hoa gì.<\/p><ul><li><strong>Bình miệng hẹp, cổ cao:<\/strong> một đến ba cành dài, dáng thanh là đủ.<\/li><li><strong>Bình miệng rộng, dáng tròn:<\/strong> hợp với bó hoa đầy đặn như cúc, hồng, cát tường.<\/li><li><strong>Bình thấp như cái bát:<\/strong> cắt hoa ngắn, đặt giữa bàn ăn.<\/li><\/ul><h2>Vài mẹo nhỏ<\/h2><ul><li>Hoa cao khoảng gấp rưỡi đến gấp đôi chiều cao bình là trông cân.<\/li><li>Bình men trơn một màu hợp với gần như mọi loại hoa. Bình nhiều hoa văn thì chọn hoa tông nhẹ cho đỡ rối.<\/li><li>Ít cành mà đặt đúng chỗ nhiều khi đẹp hơn một bó lớn.<\/li><li>Cắt xéo chân cành, tỉa lá ngập nước, thay nước mỗi một hai ngày là hoa tươi lâu.<\/li><\/ul><h2>Tuần này: hồng pastel trong bình xanh lá<\/h2><figure class=\"big\"><img src=\"img/binh-xanh-la-hoa-hong.jpg\" alt=\"Bình gốm xanh lá đôi chim cắm bó hồng nhiều màu nhẹ\"><\/figure><p class=\"cap\">Chiếc bình xanh lá có đôi chim và hoa mẫu đơn nặn nổi, cắm cùng hồng trắng, hồng phấn và hồng cam. Thân bình đã nhiều màu, nên chọn hoa tông nhẹ để không bị rối. Ảnh minh họa.<\/p><p>Cắm hoa với tôi không phải là kỹ năng, mà là một cách nghỉ. Tay bận với cành, lá, nước, đầu được yên. Và cả tuần sau đó, mỗi lần đi ngang góc nhà, lại thấy lòng nhẹ đi một chút.<\/p><h2>Vài chiếc bình gốm để cùng ngắm<\/h2><p>Những chiếc bình này đã đẹp sẵn với hoa, chim nặn nổi trên thân. Để trưng không cũng đủ làm sáng một góc nhà. Nếu muốn cắm, chỉ cần vài cành lá xanh hoặc một loại hoa cùng tông màu.<\/p><div class=\"gal\"><figure><img src=\"img/binh-xanh-ngoc-doi-chim.jpg\" alt=\"Bình xanh ngọc, đôi chim trên cành\" loading=\"lazy\"><figcaption>Bình xanh ngọc, đôi chim trên cành<\/figcaption><\/figure><figure><img src=\"img/binh-xanh-la-mau-don-vang.jpg\" alt=\"Bình xanh lá, mẫu đơn vàng\" loading=\"lazy\"><figcaption>Bình xanh lá, mẫu đơn vàng<\/figcaption><\/figure><figure><img src=\"img/binh-vang-chim-cong.jpg\" alt=\"Bình vàng, chim công\" loading=\"lazy\"><figcaption>Bình vàng, chim công<\/figcaption><\/figure><figure><img src=\"img/binh-xanh-mau-don-hong.jpg\" alt=\"Bình xanh, mẫu đơn hồng\" loading=\"lazy\"><figcaption>Bình xanh, mẫu đơn hồng<\/figcaption><\/figure><figure><img src=\"img/binh-xanh-ngoc-hoa-dao.jpg\" alt=\"Bình xanh ngọc, hoa đào\" loading=\"lazy\"><figcaption>Bình xanh ngọc, hoa đào<\/figcaption><\/figure><\/div>", "a": "", "c": "img/binh-xanh-la-hoa-hong.jpg", "tags": ["#TanManCuoiTuan", "#CamHoa", "#BinhGom"], "noCover": true}, {"id": "ve-sinh-tay-20-giay", "cat": "ksnk", "t": "Không có thời gian vệ sinh tay? Hãy mượn 20 giây lúc chào hỏi người bệnh", "s": "Vừa chào hỏi, xác định người bệnh, vừa sát khuẩn tay: không tốn thêm giây nào.", "d": "20/11/2026", "m": 2, "h": "<p>\"Bận quá, không kịp\" là lý do tôi nghe nhiều nhất khi hỏi vì sao bỏ qua vệ sinh tay. Và đó là lý do thật. Một điều dưỡng chăm nhiều người bệnh cùng lúc luôn cảm thấy mỗi giây đều quý.<\/p><p>Nhưng sau nhiều năm quan sát, tôi nhận ra: chúng ta không cần thêm thời gian. Chúng ta chỉ cần <strong>dùng chung<\/strong> khoảng thời gian vốn đã có.<\/p><h2>Khoảnh khắc đó là lúc chào hỏi và xác định người bệnh<\/h2><p>Mỗi lần đến bên giường, nhân viên y tế đều phải giao tiếp theo AIDET và xác định đúng người bệnh:<\/p><ul><li><strong>A<\/strong>, chào hỏi: \"Chào bác, hôm nay bác thấy trong người thế nào ạ?\"<\/li><li><strong>I<\/strong>, giới thiệu: \"Con là điều dưỡng Hà, phụ trách bác hôm nay.\"<\/li><li><strong>Xác định người bệnh<\/strong>: \"Bác cho con hỏi họ tên và năm sinh ạ\", rồi đối chiếu vòng đeo tay.<\/li><li><strong>D<\/strong> và <strong>E<\/strong>, thời gian và giải thích: \"Con sẽ thay băng cho bác, khoảng 10 phút.\"<\/li><\/ul><p>Những câu này mất khoảng 20 đến 30 giây, đúng bằng thời gian chà xát tay với dung dịch sát khuẩn tay nhanh mà Tổ chức Y tế Thế giới khuyến cáo.<\/p><h2>Vừa nói, vừa sát khuẩn tay<\/h2><p>Thay vì chào hỏi xong mới sát khuẩn tay, hãy làm cùng lúc: bóp dung dịch vào lòng bàn tay ngay khi bước tới giường, chà xát trong khi chào, giới thiệu và hỏi tên. Khi xác định xong người bệnh thì tay cũng vừa khô, sẵn sàng chạm vào người bệnh.<\/p><p>Không tốn thêm giây nào, mà còn có thêm hai lợi ích:<\/p><ul><li><strong>Người bệnh nhìn thấy.<\/strong> Họ yên tâm hơn khi thấy nhân viên y tế sát khuẩn tay ngay trước mặt mình.<\/li><li><strong>Thành thói quen gắn với hành động.<\/strong> Khi \"chào hỏi\" luôn đi kèm \"sát khuẩn tay\", một việc tự nhắc việc kia, không cần nhớ.<\/li><\/ul><h2>Để cách này làm được<\/h2><ul><li>Chai dung dịch phải ở ngay điểm chăm sóc: đầu giường, xe tiêm, hoặc chai nhỏ bỏ túi.<\/li><li>Tập vài lần trong buổi giao ban hay buổi hướng dẫn nhân viên mới, cho đến khi các động tác thành tự nhiên.<\/li><li>Điều dưỡng trưởng và bác sĩ làm mẫu trước.<\/li><\/ul><p>Không có thời gian thì mình mượn thời gian. Hai mươi giây chào hỏi cũng có thể là hai mươi giây bảo vệ người bệnh.<\/p>", "a": "<svg viewBox=\"0 0 640 300\" xmlns=\"http://www.w3.org/2000/svg\" role=\"img\"><rect width=\"640\" height=\"300\" fill=\"#e6f4f3\"/><circle cx=\"560\" cy=\"40\" r=\"120\" fill=\"#7fdcd2\" opacity=\".25\"/><circle cx=\"60\" cy=\"290\" r=\"110\" fill=\"#136b7d\" opacity=\".08\"/>\n<rect x=\"70\" y=\"70\" width=\"190\" height=\"96\" rx=\"22\" fill=\"#fff\"/><path d=\"M110,166 l-14,30 l40,-30z\" fill=\"#fff\"/>\n<text x=\"165\" y=\"128\" text-anchor=\"middle\" font-size=\"26\" font-weight=\"700\" fill=\"#0f4c5c\" font-family=\"Be Vietnam Pro,sans-serif\">Chào bác!<\/text>\n<g transform=\"translate(330,70)\"><path d=\"M40,170 C10,150 0,110 10,80 L30,30 C34,18 50,20 50,34 L48,70 L60,10 C64,-4 82,-2 82,14 L80,64 L94,6 C98,-8 116,-6 116,10 L110,70 L124,26 C128,12 146,16 144,32 L130,120 C126,160 100,180 70,180 Z\" fill=\"#f4b942\"/>\n<circle cx=\"40\" cy=\"60\" r=\"9\" fill=\"#7fdcd2\"/><circle cx=\"150\" cy=\"90\" r=\"7\" fill=\"#7fdcd2\"/><circle cx=\"120\" cy=\"150\" r=\"10\" fill=\"#fff\" opacity=\".8\"/><circle cx=\"20\" cy=\"120\" r=\"6\" fill=\"#fff\" opacity=\".8\"/><\/g>\n<g transform=\"translate(520,190)\"><circle r=\"54\" fill=\"#136b7d\"/><circle r=\"44\" fill=\"#fff\"/><path d=\"M0,0 L0,-34 A34,34 0 0 1 32,10 Z\" fill=\"#7fdcd2\"/><text y=\"14\" text-anchor=\"middle\" font-size=\"30\" font-weight=\"800\" fill=\"#0f4c5c\" font-family=\"Be Vietnam Pro,sans-serif\">20s<\/text><\/g><\/svg>", "c": "", "tags": ["#VeSinhTay", "#AIDET", "#KiemSoatNhiemKhuan", "#AnToanNguoiBenh", "#CamNguyen_ChatLuongYTe"]}, {"id": "gop-y-nguoi-benh", "cat": "qlcl", "t": "Làm sao để người bệnh chịu nói thật?", "s": "Năm cách để bệnh viện nghe được góp ý thật của người bệnh và gia đình.", "d": "20/11/2026", "m": 2, "h": "<p>Hòm thư góp ý ở hành lang thường trống. Phiếu khảo sát hài lòng thì gần như tờ nào cũng \"rất hài lòng\". Không phải vì mọi thứ đều tốt, mà vì người bệnh ngại nói, sợ ảnh hưởng đến việc điều trị, hoặc nghĩ nói cũng chẳng thay đổi gì.<\/p><p>Muốn nghe được góp ý thật, bệnh viện phải chủ động đi hỏi, và hỏi đúng cách.<\/p><h2>1. Hỏi đúng lúc<\/h2><ul><li><strong>Trước khi ra viện, không phải lúc đang điều trị căng thẳng.<\/strong> Người bệnh đã trải qua đủ hành trình và bớt lo bị ảnh hưởng.<\/li><li><strong>Gọi điện sau ra viện vài ngày.<\/strong> Ở nhà, người bệnh nói thoải mái hơn nhiều so với khi còn nằm trên giường bệnh.<\/li><\/ul><h2>2. Hỏi đúng người<\/h2><p>Người đi hỏi không nên là chính người vừa chăm sóc họ. Một nhân viên phòng Quản lý chất lượng hay chăm sóc khách hàng, giới thiệu rõ \"tôi không thuộc khoa điều trị\", sẽ nghe được nhiều hơn.<\/p><h2>3. Hỏi câu mở, câu cụ thể<\/h2><p>\"Anh chị có hài lòng không?\" gần như luôn nhận câu \"có\". Thay vào đó:<\/p><ul><li>\"Nếu được thay đổi một điều trong lần nằm viện này, anh chị muốn thay đổi điều gì?\"<\/li><li>\"Có lúc nào anh chị cảm thấy lo lắng hoặc không được giải thích rõ không?\"<\/li><li>\"Ai ở đây đã làm anh chị thấy được quan tâm?\" (câu này cho ta cả lời khen)<\/li><\/ul><h2>4. Mở nhiều kênh, dễ dùng<\/h2><ul><li>Mã QR dán ở đầu giường, phòng chờ, hóa đơn, dẫn đến vài câu hỏi ngắn, có thể ẩn danh.<\/li><li>Số điện thoại hoặc Zalo riêng cho góp ý, có người trả lời thật.<\/li><li>Ứng dụng (app) của bệnh viện dành cho người bệnh, có mục nhắn tin góp ý trực tiếp ngay trên app. Người bệnh nhắn lúc nào cũng được, kể cả khi đã về nhà, và bệnh viện phản hồi lại ngay trong app.<\/li><li>Đi buồng lắng nghe: định kỳ đến từng khoa, hỏi thăm trực tiếp vài người bệnh.<\/li><li>Theo dõi đánh giá trên mạng xã hội và bản đồ trực tuyến, nơi người bệnh thường nói thật nhất.<\/li><\/ul><h2>5. Cho họ thấy góp ý có kết quả<\/h2><p>Một tấm bảng nhỏ ở sảnh ghi \"Bạn đã góp ý, chúng tôi đã thay đổi\", kèm vài ví dụ cụ thể. Khi người bệnh tin rằng nói ra có ích, họ sẽ nói nhiều hơn.<\/p><p>Góp ý của người bệnh không tự đến. Bệnh viện phải tạo ra cơ hội, sự an toàn và niềm tin để họ dám nói.<\/p>", "a": "<svg viewBox=\"0 0 640 300\" xmlns=\"http://www.w3.org/2000/svg\" role=\"img\"><rect width=\"640\" height=\"300\" fill=\"#e6f4f3\"/><circle cx=\"560\" cy=\"40\" r=\"120\" fill=\"#7fdcd2\" opacity=\".25\"/><circle cx=\"60\" cy=\"290\" r=\"110\" fill=\"#136b7d\" opacity=\".08\"/>\n<rect x=\"240\" y=\"30\" width=\"160\" height=\"250\" rx=\"26\" fill=\"#0f4c5c\"/><rect x=\"252\" y=\"50\" width=\"136\" height=\"210\" rx=\"12\" fill=\"#fff\"/>\n<rect x=\"264\" y=\"66\" width=\"96\" height=\"30\" rx=\"12\" fill=\"#7fdcd2\"/><rect x=\"290\" y=\"106\" width=\"86\" height=\"30\" rx=\"12\" fill=\"#136b7d\"/>\n<rect x=\"264\" y=\"146\" width=\"104\" height=\"30\" rx=\"12\" fill=\"#7fdcd2\"/><path d=\"M320,226 c-14,-16 -34,-4 -20,14 l20,18 l20,-18 c14,-18 -6,-30 -20,-14z\" fill=\"#e8826b\"/>\n<g transform=\"translate(70,90)\" fill=\"#0f4c5c\"><rect width=\"110\" height=\"110\" rx=\"10\" fill=\"#fff\"/><rect x=\"12\" y=\"12\" width=\"30\" height=\"30\"/><rect x=\"68\" y=\"12\" width=\"30\" height=\"30\"/><rect x=\"12\" y=\"68\" width=\"30\" height=\"30\"/><rect x=\"56\" y=\"56\" width=\"12\" height=\"12\"/><rect x=\"76\" y=\"76\" width=\"22\" height=\"12\"/><rect x=\"56\" y=\"86\" width=\"12\" height=\"12\"/><\/g>\n<g transform=\"translate(460,80)\"><rect width=\"120\" height=\"140\" rx=\"10\" fill=\"#f4b942\"/><rect x=\"20\" y=\"-14\" width=\"80\" height=\"20\" rx=\"6\" fill=\"#e8826b\"/><path d=\"M60,60 l0,40\" stroke=\"#fff\" stroke-width=\"10\" stroke-linecap=\"round\"/><rect x=\"40\" y=\"36\" width=\"40\" height=\"10\" rx=\"5\" fill=\"#fff\"/><\/g><\/svg>", "c": "", "tags": ["#TraiNghiemNguoiBenh", "#GopYNguoiBenh", "#QuanLyChatLuong", "#AnToanNguoiBenh", "#CamNguyen_ChatLuongYTe"]}];
   const byId=Object.fromEntries(cats.map(c=>[c.id,c]));
+  const used=cats.filter(c=>posts.some(p=>p.cat===c.id));
+  const cnt=id=>posts.filter(p=>p.cat===id).length;
   let cur='all';
-  const chipsEl=document.getElementById('chips'),postsEl=document.getElementById('posts'),catsEl=document.getElementById('cats');
-  const used=cats.filter(c=>posts.some(p=>p.cat===c.id)||upcoming.some(p=>p.cat===c.id));
-  catsEl.innerHTML=used.map(c=>`<button class="cat" data-id="${c.id}" style="background:${c.c}"><b>${c.name}</b><span>${c.desc} · ${posts.filter(p=>p.cat===c.id).length} bài đã đăng</span></button>`).join('');
+  const $=id=>document.getElementById(id);
+  const seriesEl=$('series'),chipsEl=$('chips'),postsEl=$('posts');
+  const soon=new Set(['cai-tien']);
+  const tiles=cats.filter(c=>cnt(c.id)||soon.has(c.id));
+  seriesEl.innerHTML=tiles.map(c=>cnt(c.id)?`<button class="tile" data-id="${c.id}" style="background:${c.bg};color:${c.fg}"><div><span class="no">CHUYÊN ĐỀ ${c.n}</span><b>${c.name}</b><span class="d">${c.desc}</span></div><span class="count"><i>${cnt(c.id)} bài</i> Xem →</span></button>`:`<div class="tile" style="background:${c.bg};color:${c.fg};cursor:default"><div><span class="no">CHUYÊN ĐỀ ${c.n}</span><b>${c.name}</b><span class="d">${c.desc}</span></div><span class="count"><i>Sắp ra mắt</i></span></div>`).join('');
+  const badge=c=>`<span class="badge" style="background:${c.bg};color:${c.fg}">${c.name}</span>`;
+  const tagsHtml=p=>`<div class="ht">${(p.tags||[]).map(t=>`<span>${t}</span>`).join('')}</div>`;
+  const thumb=p=>`<div class="thumb">${p.c?`<img src="${p.c}" alt="" loading="lazy">`:p.a}</div>`;
   const render=()=>{
     chipsEl.innerHTML=[{id:'all',name:'Tất cả'},...used].map(c=>`<button class="chip" data-id="${c.id}" aria-pressed="${c.id===cur}">${c.name}</button>`).join('');
-    const ok=p=>cur==='all'||p.cat===cur;
-    const tag=c=>`<span class="tag" style="background:${c.c}">${c.name}</span>`;
-    postsEl.innerHTML=posts.filter(ok).map(p=>{const c=byId[p.cat];return `<a class="post live" href="#${p.id}"><div class="thumb">${p.c?`<img src="${p.c}" alt="" loading="lazy">`:p.a}</div>${tag(c)}<h3>${p.t}</h3><p>${p.s}</p><small>${p.d} · ${p.m} phút đọc · Đọc bài →</small></a>`}).join('')
-      +upcoming.filter(ok).map(p=>{const c=byId[p.cat];return `<article class="post soon">${tag(c)}<h3>${p.t}</h3><p>${p.s}</p><small>Sắp ra mắt</small></article>`}).join('');
+    const list=posts.filter(p=>cur==='all'||p.cat===cur);
+    postsEl.innerHTML=list.map((p,i)=>{const c=byId[p.cat];const f=i===0;return `<a class="post${f?' feat':''}" href="#${p.id}">${thumb(p)}<div class="in">${f?'<span class="newtag">Bài mới nhất</span>':''}${badge(c)}<h3>${p.t}</h3><p>${p.s}</p>${tagsHtml({tags:(p.tags||[]).slice(0,f?5:3)})}<small>${p.d} · ${p.m} phút đọc · Đọc bài →</small></div></a>`}).join('');
   };
-  const pick=e=>{const b=e.target.closest('[data-id]');if(!b)return;cur=b.dataset.id;render();if(e.currentTarget===catsEl)chipsEl.scrollIntoView({behavior:'smooth',block:'start'})};
-  chipsEl.addEventListener('click',pick);
-  catsEl.addEventListener('click',pick);
+  const pick=e=>{const b=e.target.closest('[data-id]');if(!b)return;cur=b.dataset.id;render();if(e.currentTarget===seriesEl)document.getElementById('bai-viet').scrollIntoView({behavior:'smooth'})};
+  chipsEl.addEventListener('click',pick);seriesEl.addEventListener('click',pick);
   render();
-  const rd=document.getElementById('reader');
+  const toText=p=>{
+    const d=document.createElement('div');d.innerHTML=p.h;
+    const out=[p.t.toUpperCase(),''];
+    d.querySelectorAll('p,h2,li,figcaption').forEach(el=>{
+      if(el.closest('.gal'))return;
+      const t=el.textContent.trim();if(!t)return;
+      if(el.tagName==='H2')out.push('',t.toUpperCase());
+      else if(el.tagName==='LI')out.push('• '+t);
+      else out.push(t,'');
+    });
+    out.push('');
+    if(pro.has(p.cat))out.push(`“${MOTTO}”`,SIGN,'');
+    out.push((p.tags||[]).join(' '));
+    return out.join('\n').replace(/\n{3,}/g,'\n\n').trim();
+  };
+  const copy=async(txt,btn)=>{
+    try{await navigator.clipboard.writeText(txt)}catch(e){const ta=document.createElement('textarea');ta.value=txt;document.body.appendChild(ta);ta.select();try{document.execCommand('copy')}catch(_){}ta.remove()}
+    const s=btn.nextElementSibling;if(s){s.textContent='Đã sao chép. Dán vào Facebook là xong.';}
+  };
+  const rd=$('reader');
   const show=()=>{
     const id=location.hash.slice(1),p=posts.find(x=>x.id===id);
     if(!p){if(!rd.hidden){rd.hidden=true;document.body.style.overflow=''}return}
     const c=byId[p.cat],i=posts.indexOf(p),nx=posts[(i+1)%posts.length];
-    rd.innerHTML=`<div class="rtop"><a class="back" href="#goc-chia-se">← Góc chia sẻ</a></div><article class="art"><span class="tag" style="background:${c.c}">${c.name}</span><h1>${p.t}</h1><p class="meta">Trần Thị Cẩm Nguyên · ${p.d} · ${p.m} phút đọc</p>${p.c&&p.id!=='binh-gom-hoa-cuoi-tuan'?`<div class="hero-art"><img src="${p.c}" alt=""></div>`:p.a?`<div class="hero-art">${p.a}</div>`:''}<div class="body">${p.h}</div><a class="next" href="#${nx.id}"><span>Bài tiếp theo</span><b>${nx.t}</b></a></article>`;
+    const cover=p.c&&!p.noCover?`<div class="cover"><img src="${p.c}" alt=""></div>`:p.a?`<div class="cover">${p.a}</div>`:'';
+    const sign=pro.has(p.cat)?`<div class="sign"><span class="mot">“${MOTTO}”</span><span class="who">Trần Thị Cẩm Nguyên</span><span class="role">ThS Quản lý bệnh viện · 15 năm Kiểm soát nhiễm khuẩn & Quản lý chất lượng</span>${tagsHtml(p)}<div class="tools"><button class="copy" type="button">Sao chép bài để đăng Facebook</button><span class="copied" aria-live="polite"></span></div></div>`:`<div class="sign"><span class="who">Trần Thị Cẩm Nguyên</span>${tagsHtml(p)}<div class="tools"><button class="copy" type="button">Sao chép bài để đăng Facebook</button><span class="copied" aria-live="polite"></span></div></div>`;
+    rd.innerHTML=`<div class="rtop"><div class="wrap"><a class="back" href="#bai-viet">← Tất cả bài viết</a></div></div><article class="article">${badge(c)}<h1>${p.t}</h1><p class="meta">Trần Thị Cẩm Nguyên · ${p.d} · ${p.m} phút đọc</p>${tagsHtml(p)}${cover}<div class="body">${p.h}</div>${sign}<a class="next" href="#${nx.id}"><span>Bài tiếp theo</span><b>${nx.t}</b></a></article>`;
+    rd.querySelector('.copy').addEventListener('click',e=>copy(toText(p),e.currentTarget));
     rd.hidden=false;document.body.style.overflow='hidden';rd.scrollTop=0;
   };
   window.addEventListener('hashchange',show);show();
